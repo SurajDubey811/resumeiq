@@ -1,0 +1,52 @@
+[
+  {
+    "name": "sample_jd",
+    "resume": "Alex Mercer\nalex.mercer@example.com | (555) 987-6543 | linkedin.com/in/alexmercer | github.com/alexmercer\nNew York, NY\n\nProfessional Summary\nResults-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications.\n\nTechnical Skills\nPython, FastAPI, TypeScript, React, Docker, Kubernetes, AWS, PostgreSQL, Redis, CI/CD, Git\n\nWork Experience\nSenior Software Engineer - CloudScale Inc. (2021 - Present)\n\u2022 Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.\n\u2022 Spearheaded database query optimization for PostgreSQL and Redis, saving $40,000 in monthly infrastructure expenses.\n\u2022 Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.\n\nSoftware Engineer - NextGen Apps (2018 - 2021)\n\u2022 Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.\n\u2022 Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours.\n\nEducation\nBachelor of Science in Computer Science - Columbia University (2018)",
+    "jd": "Job Title: Senior Backend Engineer\n\nRequirements:\n\u2022 5+ years of experience in backend software engineering\n\u2022 Strong proficiency in Python, FastAPI, and PostgreSQL\n\u2022 Experience with container orchestration using Kubernetes (or k8s) and Docker\n\u2022 Demonstrated experience deploying systems on AWS cloud infrastructure\n\u2022 Bachelor's degree in Computer Science or related engineering discipline\n\nPreferred Qualifications:\n\u2022 Familiarity with Redis in-memory caching and message queues\n\u2022 Experience with TypeScript or modern frontend frameworks"
+  },
+  {
+    "name": "sample_resume_only",
+    "resume": "Alex Mercer\nalex.mercer@example.com | (555) 987-6543 | linkedin.com/in/alexmercer | github.com/alexmercer\nNew York, NY\n\nProfessional Summary\nResults-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications.\n\nTechnical Skills\nPython, FastAPI, TypeScript, React, Docker, Kubernetes, AWS, PostgreSQL, Redis, CI/CD, Git\n\nWork Experience\nSenior Software Engineer - CloudScale Inc. (2021 - Present)\n\u2022 Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.\n\u2022 Spearheaded database query optimization for PostgreSQL and Redis, saving $40,000 in monthly infrastructure expenses.\n\u2022 Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.\n\nSoftware Engineer - NextGen Apps (2018 - 2021)\n\u2022 Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.\n\u2022 Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours.\n\nEducation\nBachelor of Science in Computer Science - Columbia University (2018)",
+    "jd": null
+  },
+  {
+    "name": "strong_jd",
+    "resume": "Priya Nair\npriya.nair@example.com | +1 (415) 555-0132 | linkedin.com/in/priyanair | github.com/priyanair\nSeattle, WA\n\nProfessional Summary\nSenior Backend Engineer with 8+ years of experience designing distributed systems, APIs and cloud platforms.\n\nTechnical Skills\nPython, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, Terraform, CI/CD, Kafka, React, TypeScript\n\nWork Experience\nSenior Backend Engineer - DataPlatform Inc. (2020 - Present)\n\u2022 Architected event-driven microservices with FastAPI and Kafka processing 40M events daily, reducing p99 latency by 180 ms.\n\u2022 Spearheaded Kubernetes migration on AWS, cutting infrastructure spend by $25,000 monthly.\n\u2022 Mentored a team of 5 engineers and led design reviews for distributed systems.\n\u2022 Automated CI/CD pipelines with GitHub Actions, reducing release time from 2 hours to 20 minutes.\n\nBackend Engineer - FinServe (2017 - 2020)\n\u2022 Developed REST APIs in Python and PostgreSQL serving 2M users.\n\u2022 Optimized database queries and Redis caching, improving throughput 3x.\n\nEducation\nMaster of Science in Computer Science - University of Washington (2017)\n\nCertifications\nAWS Certified Solutions Architect",
+    "jd": "Senior Backend Engineer\n\nRequirements:\n\u2022 6+ years of experience in backend engineering\n\u2022 Strong Python, FastAPI and PostgreSQL\n\u2022 Docker and Kubernetes in production\n\u2022 AWS cloud infrastructure\n\u2022 Master's degree in Computer Science\n\nPreferred Qualifications:\n\u2022 Redis caching\n\u2022 Kafka event streaming\n\u2022 Terraform"
+  },
+  {
+    "name": "weak_jd",
+    "resume": "Bob Smith\nbob@example.com\n\nExperience\nWorked at a company doing software stuff for a while.\nResponsible for fixing bugs and helping the team.\nWorked on various projects as needed.",
+    "jd": "Software Engineer\n\nRequirements:\n\u2022 5+ years of experience\n\u2022 Python, Docker, Kubernetes, AWS\n\u2022 Bachelor's degree"
+  },
+  {
+    "name": "missing_sections",
+    "resume": "Jane Doe\njane.doe@example.com\n\nWork Experience\nSoftware Engineer - Acme Corp (2019 - Present)\n\u2022 Developed internal tools in Python for the operations team.\n\u2022 Built reporting dashboards used by 200 users across departments.\n\u2022 Automated spreadsheet workflows, saving 10 hours weekly.",
+    "jd": null
+  },
+  {
+    "name": "keyword_stuffed",
+    "resume": "Sam Lee\nsam.lee@example.com | (212) 555-0147\n\nTechnical Skills\nPython, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python\n\nWork Experience\nDeveloper - StuffCo (2022 - Present)\n\u2022 Developed Python scripts for data processing tasks.",
+    "jd": "Python Developer\n\nRequirements:\n\u2022 Python\n\u2022 Docker\n\u2022 PostgreSQL"
+  },
+  {
+    "name": "no_metrics_passive",
+    "resume": "Alex Ray\nalex.ray@example.com | (646) 555-0119 | New York, NY\n\nProfessional Summary\nSoftware engineer focused on backend services and test automation.\n\nTechnical Skills\nPython, Selenium, Pytest, Docker, SQL\n\nWork Experience\nQA Automation Engineer - TestWorks (2021 - Present)\n\u2022 Responsible for developing automated regression suites for the checkout platform.\n\u2022 Worked on building API test frameworks for payment services.\n\u2022 Helped with maintaining CI pipelines for nightly test execution.\n\u2022 Develop test plans and automation scripts for new features.\n\nEducation\nBachelor of Engineering in Computer Engineering - State University (2021)",
+    "jd": "Job Title: Senior Backend Engineer\n\nRequirements:\n\u2022 5+ years of experience in backend software engineering\n\u2022 Strong proficiency in Python, FastAPI, and PostgreSQL\n\u2022 Experience with container orchestration using Kubernetes (or k8s) and Docker\n\u2022 Demonstrated experience deploying systems on AWS cloud infrastructure\n\u2022 Bachelor's degree in Computer Science or related engineering discipline\n\nPreferred Qualifications:\n\u2022 Familiarity with Redis in-memory caching and message queues\n\u2022 Experience with TypeScript or modern frontend frameworks"
+  },
+  {
+    "name": "synonym_match",
+    "resume": "Kim Park\nkim.park@example.com | (206) 555-0173\n\nProfessional Summary\nPlatform engineer with 5+ years of experience running container platforms.\n\nTechnical Skills\nk8s, golang, postgres, js, docker\n\nWork Experience\nPlatform Engineer - CloudOps (2020 - Present)\n\u2022 Deployed golang services on k8s clusters serving 500k requests daily.\n\u2022 Automated postgres backups and monitoring with Prometheus.\n\nEducation\nBachelor of Science in Information Systems - City University (2020)",
+    "jd": "Platform Engineer\n\nRequirements:\n\u2022 Kubernetes\n\u2022 Go\n\u2022 PostgreSQL\n\u2022 JavaScript\n\u2022 Docker\n\nPreferred Qualifications:\n\u2022 Redis\n\u2022 Terraform"
+  },
+  {
+    "name": "seniority_education_gap",
+    "resume": "Tom Reed\ntom.reed@example.com | (312) 555-0126\n\nProfessional Summary\nJunior developer with 2+ years of experience in web development.\n\nTechnical Skills\nJavaScript, React, HTML, CSS, Git\n\nWork Experience\nJunior Developer - WebStudio (2024 - Present)\n\u2022 Developed marketing pages in React for 30 clients.\n\u2022 Implemented responsive layouts improving mobile conversion.\n\nEducation\nBachelor of Arts in Design - Art Institute (2024)",
+    "jd": "Staff Software Engineer\n\nRequirements:\n\u2022 8+ years of experience leading platform teams\n\u2022 JavaScript and React\n\u2022 Master's degree in Computer Science"
+  },
+  {
+    "name": "tiny_resume_only",
+    "resume": "John Doe\njohn@example.com\nSoftware developer looking for work.",
+    "jd": null
+  }
+]
