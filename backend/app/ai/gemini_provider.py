@@ -12,7 +12,11 @@ from app.parser.section_parser import is_header_or_date_line
 
 logger = get_logger("resumeiq.ai")
 
-GEMINI_MODELS = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-2.5-flash"]
+# Gemini Flash is discontinued; do not re-add Flash model IDs.
+# Primary: Gemini 4 Hydrogen (GA 12 Nov 2026, free and paid tiers).
+# Single-model list: no other Gemini 4 fallback verified for this API surface;
+# on failure the provider falls back to the local rule-based rewriter.
+GEMINI_MODELS = ["gemini-4-hydrogen"]
 
 
 class GeminiAIProvider(BaseAIProvider):
@@ -55,7 +59,7 @@ class GeminiAIProvider(BaseAIProvider):
             "2. DO NOT prepend generic words like 'Delivered' onto verbs.\n"
             "3. Apply Google's XYZ formula: Accomplished [X] as measured by [Y], by doing [Z].\n"
             "4. Start each suggested revision with a strong past-tense action verb (e.g. 'Architected', 'Spearheaded', 'Engineered', 'Automated', 'Optimized', 'Accelerated').\n"
-            "5. Anchor technical execution with realistic, concrete metrics (e.g., test coverage percentages, latency reductions, infrastructure cost savings, release speedups).\n"
+            "5. NEVER invent metrics. Use only numbers already present in the original bullet. If a metric would strengthen the bullet but none is present, insert a clearly marked placeholder such as [X%] or [N users] for the candidate to fill in with a real figure.\n"
             "6. Preserve the candidate's actual technology stack; do NOT hallucinate tools or frameworks they didn't use.\n\n"
             f"RESUME BULLET POINTS:\n{bullets_sample}\n\n"
             f"TARGET JOB REQUIREMENTS:\n{(job_description or 'No specific JD provided - optimize for general ATS health')[:1200]}\n\n"
@@ -67,7 +71,7 @@ class GeminiAIProvider(BaseAIProvider):
             "- category: string (one of 'Action Verbs & Impact', 'Measurable Metrics', 'Keyword Alignment')\n"
         )
 
-        headers = {"Content-Type": "application/json"}
+        headers = {"Content-Type": "application/json", "x-goog-api-key": self.api_key}
         payload = {
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {
@@ -78,7 +82,7 @@ class GeminiAIProvider(BaseAIProvider):
 
         # Try active models in order
         for model in GEMINI_MODELS:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={self.api_key}"
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             try:
                 async with httpx.AsyncClient(timeout=settings.ai_request_timeout_seconds) as client:
                     res = await client.post(url, json=payload, headers=headers)

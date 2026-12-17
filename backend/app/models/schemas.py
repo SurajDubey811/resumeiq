@@ -14,8 +14,8 @@ class ContactInfo(BaseModel):
 class ExtractedSection(BaseModel):
     name: str = Field(description="Normalized section key (e.g. experience, education, skills, summary, projects, certifications, other)")
     raw_title: str = Field(description="Original section title found in resume")
-    content: str = Field(description="Extracted text body for this section")
-    bullets: List[str] = Field(default_factory=list, description="Extracted bullet points or distinct achievement lines")
+    content: str = Field(max_length=200_000, description="Extracted text body for this section")
+    bullets: List[str] = Field(default_factory=list, max_length=500, description="Extracted bullet points or distinct achievement lines")
 
 
 class ParsedResume(BaseModel):
@@ -23,7 +23,7 @@ class ParsedResume(BaseModel):
     file_type: str  # "pdf" or "docx"
     page_count: int = 1
     word_count: int = 0
-    raw_text: str
+    raw_text: str = Field(max_length=200_000)
     contact_info: ContactInfo = Field(default_factory=ContactInfo)
     sections: List[ExtractedSection] = Field(default_factory=list)
     is_scanned_pdf: bool = False
@@ -120,9 +120,9 @@ class ATSScorecard(BaseModel):
 
 
 class AnalyzeRequest(BaseModel):
-    resume_text: str
-    filename: Optional[str] = "resume.pdf"
-    job_description: Optional[str] = None
+    resume_text: str = Field(max_length=200_000)
+    filename: Optional[str] = Field(default="resume.pdf", max_length=255)
+    job_description: Optional[str] = Field(default=None, max_length=100_000)
     parsed_resume: Optional[ParsedResume] = None
 
 
@@ -145,10 +145,10 @@ class ImprovementSuggestion(BaseModel):
 
 
 class ImproveRequest(BaseModel):
-    resume_text: str
-    job_description: Optional[str] = None
-    sections: Optional[List[ExtractedSection]] = None
-    focus_areas: Optional[List[str]] = None
+    resume_text: str = Field(max_length=200_000)
+    job_description: Optional[str] = Field(default=None, max_length=100_000)
+    sections: Optional[List[ExtractedSection]] = Field(default=None, max_length=50)
+    focus_areas: Optional[List[str]] = Field(default=None, max_length=20)
     use_ai: bool = False
 
 
@@ -161,14 +161,14 @@ class ImproveResponse(BaseModel):
 
 
 class AcceptedChange(BaseModel):
-    original_text: str
-    suggested_text: str
+    original_text: str = Field(max_length=10_000)
+    suggested_text: str = Field(max_length=10_000)
 
 
 class ExportRequest(BaseModel):
-    resume_text: str
-    file_type: str = "pdf"  # "pdf" or "docx"
-    filename: Optional[str] = "resume"
-    target_format: Optional[str] = None  # "pdf" or "docx"
-    accepted_changes: List[AcceptedChange] = Field(default_factory=list)
+    resume_text: str = Field(max_length=200_000)
+    file_type: str = Field(default="pdf", max_length=10)  # "pdf" or "docx"
+    filename: Optional[str] = Field(default="resume", max_length=255)
+    target_format: Optional[str] = Field(default=None, max_length=10)  # "pdf" or "docx"
+    accepted_changes: List[AcceptedChange] = Field(default_factory=list, max_length=200)
 

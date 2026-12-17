@@ -77,6 +77,7 @@ def extract_text_from_pdf(content: bytes, filename: str) -> ParsedResume:
             warnings.append(ocr_msg)
 
         extracted_text_blocks: List[str] = []
+        link_uris: List[str] = []
         has_tables_or_columns = False
 
         for page_idx, page in enumerate(doc):
@@ -94,11 +95,21 @@ def extract_text_from_pdf(content: bytes, filename: str) -> ParsedResume:
                     if abs(b1[1] - b2[1]) < 10 and abs(b2[0] - b1[2]) > 50:
                         has_tables_or_columns = True
 
+            # Hyperlink annotations often hold LinkedIn/GitHub URLs that
+            # never appear as visible text.
+            for link in page.get_links():
+                uri = (link.get("uri") or "").strip()
+                if uri and uri not in link_uris:
+                    link_uris.append(uri)
+
             page_text = "\n".join([b[4].strip() for b in blocks if b[6] == 0 and b[4].strip()])
             if page_text:
                 extracted_text_blocks.append(page_text)
 
         full_raw_text = "\n\n".join(extracted_text_blocks).strip()
+        unseen_links = [u for u in link_uris if u not in full_raw_text]
+        if unseen_links:
+            full_raw_text = (full_raw_text + "\n" + "\n".join(unseen_links)).strip()
 
         if has_tables_or_columns:
             warnings.append(
@@ -140,7 +151,25 @@ def extract_text_from_docx(content: bytes, filename: str) -> ParsedResume:
         raise ResumeParsingError(f"Failed to open DOCX document. File may be corrupted or not a valid Word document: {str(e)}")
 
     paragraphs_text: List[str] = []
-    
+
+    # Headers/footers often carry contact info; extract once, deduplicated
+    # (sections may share or repeat them).
+    header_texts: List[str] = []
+    footer_texts: List[str] = []
+    for section in doc.sections:
+        for part, bucket in ((section.header, header_texts), (section.footer, footer_texts)):
+            for p in part.paragraphs:
+                txt = p.text.strip()
+                if txt and txt not in bucket:
+                    bucket.append(txt)
+            for table in part.tables:
+                for row in table.rows:
+                    for cell in row.cells:
+                        txt = cell.text.strip()
+                        if txt and txt not in bucket:
+                            bucket.append(txt)
+    paragraphs_text.extend(header_texts)
+
     # Extract body paragraphs
     for p in doc.paragraphs:
         txt = p.text.strip()
@@ -171,8 +200,9 @@ def extract_text_from_docx(content: bytes, filename: str) -> ParsedResume:
                 if deduped_cells:
                     paragraphs_text.append(" | ".join(deduped_cells))
 
+    paragraphs_text.extend(t for t in footer_texts if t not in paragraphs_text)
     full_raw_text = "\n".join(paragraphs_text).strip()
-    
+
     if len(full_raw_text) == 0:
         raise EmptyFileError("DOCX document contains no readable text.")
 
