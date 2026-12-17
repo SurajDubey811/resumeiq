@@ -31,6 +31,15 @@ app.add_middleware(
 # Mount API routes
 app.include_router(api_router, prefix="/api")
 
+def resolve_spa_file(dist_path: Path, full_path: str) -> Path | None:
+    """Resolve a request path inside the SPA dist dir, or None if it escapes."""
+    dist_root = dist_path.resolve()
+    candidate = (dist_root / full_path).resolve()
+    if candidate != dist_root and dist_root not in candidate.parents:
+        return None
+    return candidate if candidate.is_file() else None
+
+
 # Static frontend serving (for single-service production deployment)
 frontend_dist_path = Path(__file__).resolve().parent.parent.parent / "frontend" / "dist"
 if frontend_dist_path.exists() and (frontend_dist_path / "index.html").exists():
@@ -43,8 +52,8 @@ if frontend_dist_path.exists() and (frontend_dist_path / "index.html").exists():
         if full_path.startswith("api/"):
             return JSONResponse(status_code=404, content={"detail": "Not found"})
         
-        file_target = frontend_dist_path / full_path
-        if file_target.is_file():
+        file_target = resolve_spa_file(frontend_dist_path, full_path)
+        if file_target is not None:
             return FileResponse(file_target)
         return FileResponse(frontend_dist_path / "index.html")
 else:

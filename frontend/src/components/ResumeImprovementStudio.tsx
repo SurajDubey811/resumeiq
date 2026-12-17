@@ -9,6 +9,8 @@ interface ResumeImprovementStudioProps {
   sections?: ExtractedSection[];
   filename?: string;
   fileType?: string;
+  /** The uploaded file, kept so DOCX export can preserve its formatting. */
+  originalFile?: File | null;
   onBack: () => void;
 }
 
@@ -18,6 +20,7 @@ export const ResumeImprovementStudio: React.FC<ResumeImprovementStudioProps> = (
   sections,
   filename,
   fileType = 'pdf',
+  originalFile,
   onBack,
 }) => {
   const [useAI, setUseAI] = useState(false);
@@ -26,6 +29,7 @@ export const ResumeImprovementStudio: React.FC<ResumeImprovementStudioProps> = (
   const [suggestions, setSuggestions] = useState<ImprovementSuggestion[]>([]);
   const [disclaimer, setDisclaimer] = useState<string>('');
   const [copied, setCopied] = useState(false);
+  const [exportNotice, setExportNotice] = useState<string | null>(null);
 
   const fetchSuggestions = async (enableAI: boolean) => {
     setLoading(true);
@@ -76,12 +80,19 @@ export const ResumeImprovementStudio: React.FC<ResumeImprovementStudioProps> = (
         .map((s) => ({ original_text: s.original_text, suggested_text: s.suggested_text }));
 
       const effectiveFormat = targetFormat || (fileType.toLowerCase().includes('docx') ? 'docx' : 'pdf');
-      const { blob, downloadName } = await exportResumeDocument(
+      const { blob, downloadName, preservedFormatting, warning } = await exportResumeDocument(
         resumeText,
         fileType,
         acceptedList,
         filename || 'resume',
-        effectiveFormat
+        effectiveFormat,
+        originalFile
+      );
+      setExportNotice(
+        warning ??
+          (preservedFormatting
+            ? 'Downloaded with your original formatting preserved — only the accepted text changed.'
+            : null)
       );
 
       const url = URL.createObjectURL(blob);
@@ -280,8 +291,13 @@ export const ResumeImprovementStudio: React.FC<ResumeImprovementStudioProps> = (
               </span>
             </div>
             <p className="text-xs text-slate-400 mt-1 max-w-xl">
-              Export your resume with your {acceptedCount} accepted improvement(s) incorporated directly into a cleanly formatted, ATS-compliant {fileType.toUpperCase()} document.
+              {fileType.toLowerCase().includes('docx') && originalFile
+                ? `Your ${acceptedCount} accepted improvement(s) are applied directly inside your uploaded Word document, preserving its original formatting, layout and styling.`
+                : `Export your resume with your ${acceptedCount} accepted improvement(s) incorporated directly into a cleanly formatted, ATS-compliant ${fileType.toUpperCase()} document.`}
             </p>
+            {exportNotice && (
+              <p className="text-xs text-amber-300 mt-2 max-w-xl">{exportNotice}</p>
+            )}
           </div>
 
           <div className="flex flex-wrap items-center gap-3">

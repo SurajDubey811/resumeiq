@@ -1,4 +1,4 @@
-from fastapi import APIRouter, UploadFile, File, HTTPException, status, Response
+from fastapi import APIRouter, Depends, UploadFile, File, HTTPException, status, Response
 from app.config import settings
 from app.models.schemas import (
     HealthResponse,
@@ -19,6 +19,7 @@ from app.parser.extractor import (
     ResumeParsingError,
 )
 from app.utils.logger import get_logger
+from app.utils.rate_limit import rate_limit
 
 logger = get_logger("resumeiq.api")
 router = APIRouter()
@@ -34,7 +35,7 @@ async def health_check():
     )
 
 
-@router.post("/resumes/parse", response_model=ParseResponse)
+@router.post("/resumes/parse", response_model=ParseResponse, dependencies=[Depends(rate_limit(20, "parse"))])
 async def parse_resume(file: UploadFile = File(...)):
     """
     Parses an uploaded PDF or DOCX resume.
@@ -46,18 +47,23 @@ async def parse_resume(file: UploadFile = File(...)):
             detail="Missing filename."
         )
 
-    logger.info(f"Received parse request for file: {file.filename}")
 
     try:
-        # Read contents with streaming check for size limit
-        content = await file.read()
-        
-        if len(content) > settings.max_upload_size_bytes:
-            limit_mb = settings.max_upload_size_bytes // (1024 * 1024)
-            raise HTTPException(
-                status_code=status.HTTP_413_REQUEST_ENTITY_TOO_LARGE,
-                detail=f"Uploaded file exceeds the maximum allowed size of {limit_mb}MB."
-            )
+        # Stream in chunks and abort as soon as the size limit is exceeded,
+        # so an oversized upload is never fully loaded into memory.
+        chunks = []
+        total = 0
+        while chunk := await file.read(1024 * 1024):
+            total += len(chunk)
+            if total > settings.max_upload_size_bytes:
+                limit_mb = settings.max_upload_size_bytes // (1024 * 1024)
+                raise HTTPException(
+                    status_code=status.HTTP_413_REQUEST_ENTITY_TOO_LARGE,
+                    detail=f"Uploaded file exceeds the maximum allowed size of {limit_mb}MB."
+                )
+            chunks.append(chunk)
+        content = b"".join(chunks)
+        logger.info("Received parse request: %d bytes, content_type=%s", total, file.content_type)
 
         parsed_resume = parse_resume_bytes(content, file.filename)
         return ParseResponse(
@@ -65,6 +71,8 @@ async def parse_resume(file: UploadFile = File(...)):
             data=parsed_resume
         )
 
+    except HTTPException:
+        raise
     except EmptyFileError as e:
         logger.warning(f"Empty file uploaded: {str(e)}")
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
@@ -88,7 +96,7 @@ async def parse_resume(file: UploadFile = File(...)):
         await file.close()
 
 
-@router.post("/analyze", response_model=AnalyzeResponse)
+@router.post("/analyze", response_model=AnalyzeResponse, dependencies=[Depends(rate_limit(60, "analyze"))])
 async def analyze_resume(request: AnalyzeRequest):
     """
     Analyzes resume against job description (or runs resume-only general ATS check).
@@ -134,11 +142,11 @@ async def analyze_resume(request: AnalyzeRequest):
         logger.error(f"Analysis engine error: {str(e)}")
         raise HTTPException(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
-            detail=f"An error occurred during ATS analysis: {str(e)}"
+            detail="An error occurred during ATS analysis."
         )
 
 
-@router.post("/resumes/improve", response_model=ImproveResponse)
+@router.post("/resumes/improve", response_model=ImproveResponse, dependencies=[Depends(rate_limit(20, "improve"))])
 async def improve_resume(request: ImproveRequest):
     """
     Generates side-by-side revision suggestions for selected resume bullet points.
@@ -186,11 +194,11 @@ async def improve_resume(request: ImproveRequest):
         logger.error(f"Improvement error: {str(e)}")
         raise HTTPException(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
-            detail=f"Failed to generate resume improvements: {str(e)}"
+            detail="Failed to generate resume improvements."
         )
 
 
-@router.post("/resumes/export")
+@router.post("/resumes/export", dependencies=[Depends(rate_limit(20, "export"))])
 async def export_resume_document(request: ExportRequest):
     """
     Exports the updated resume with accepted changes incorporated.
@@ -227,7 +235,7 @@ async def export_resume_document(request: ExportRequest):
         logger.error(f"Resume export error: {str(e)}")
         raise HTTPException(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
-            detail=f"Failed to generate resume export: {str(e)}"
+            detail="Failed to generate resume export."
         )
 
 

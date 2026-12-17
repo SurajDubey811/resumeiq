@@ -9,7 +9,7 @@ import { JobComparisonCard } from './components/JobComparisonCard';
 import { ExtractionReviewModal } from './components/ExtractionReviewModal';
 import { ResumeImprovementStudio } from './components/ResumeImprovementStudio';
 import { ParsedResume, ATSScorecard } from './types';
-import { parseResume, analyzeResume } from './services/api';
+import { parseResume, analyzeResume, buildParsedResumeFromText } from './services/api';
 import {
   UploadCloud,
   FileText,
@@ -119,26 +119,13 @@ export const App: React.FC = () => {
 
   const handleLoadSample = () => {
     setError(null);
+    setFile(null);
     setResumeText(SAMPLE_RESUME_TEXT);
     setJobDescription(SAMPLE_JD_TEXT);
-    setParsedResume({
-      filename: 'alex_mercer_resume.pdf',
-      file_type: 'pdf',
-      page_count: 1,
-      word_count: SAMPLE_RESUME_TEXT.split(/\s+/).length,
-      raw_text: SAMPLE_RESUME_TEXT,
-      contact_info: {
-        email: 'alex.mercer@example.com',
-        phone: '(555) 987-6543',
-        linkedin: 'https://linkedin.com/in/alexmercer',
-        github: 'https://github.com/alexmercer',
-        location: 'New York, NY',
-      },
-      sections: [],
-      is_scanned_pdf: false,
-      ocr_recommended: false,
-      warnings: [],
-    });
+    // Parse the sample locally so it is scored on its actual sections and
+    // contact info (previously sections: [] was sent, scoring it as if it
+    // had no experience/skills/education sections at all).
+    setParsedResume(buildParsedResumeFromText(SAMPLE_RESUME_TEXT, 'alex_mercer_resume.pdf'));
   };
 
   const runAnalysis = async (confirmedText?: string) => {
@@ -204,6 +191,17 @@ export const App: React.FC = () => {
       />
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {/* Browser-only demo notice */}
+        <div className="mb-6 px-4 py-3 bg-indigo-950/40 border border-indigo-500/30 rounded-xl flex items-start gap-3 text-xs text-indigo-200">
+          <ShieldCheck className="w-4 h-4 text-indigo-400 flex-shrink-0 mt-0.5" />
+          <span>
+            <span className="font-semibold">Browser-only demo:</span> parsing, scoring, suggestions and
+            export run entirely on your device — no resume data is uploaded or leaves this browser. AI
+            improvement is disabled; suggestions are deterministic and local, with bracketed placeholders
+            like [X%] for metrics only you can supply.
+          </span>
+        </div>
+
         {/* Error Notification */}
         {error && (
           <div className="mb-6 p-4 bg-rose-950/40 border border-rose-500/40 rounded-xl flex items-start gap-3 text-sm text-rose-200 animate-fade-in shadow-md">
@@ -544,6 +542,7 @@ export const App: React.FC = () => {
             sections={parsedResume?.sections}
             filename={parsedResume?.filename || (file ? file.name : 'resume.pdf')}
             fileType={parsedResume?.file_type || (file?.name.endsWith('.docx') ? 'docx' : 'pdf')}
+            originalFile={file}
             onBack={() => setView('results')}
           />
         )}

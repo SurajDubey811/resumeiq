@@ -188,3 +188,39 @@ def test_api_parse_unsupported_file():
     files = {"file": ("notes.txt", b"plain text", "text/plain")}
     response = client.post("/api/resumes/parse", files=files)
     assert response.status_code == 415
+
+
+def test_docx_header_footer_extracted():
+    import io
+    import docx
+    from app.parser.extractor import parse_resume_bytes
+    doc = docx.Document()
+    section = doc.sections[0]
+    section.header.paragraphs[0].text = "jane@example.com | linkedin.com/in/jane"
+    section.footer.paragraphs[0].text = "References available on request"
+    doc.add_paragraph("Jane Doe")
+    doc.add_paragraph("Experience")
+    doc.add_paragraph("Built Python automation frameworks for five years.")
+    buf = io.BytesIO()
+    doc.save(buf)
+    parsed = parse_resume_bytes(buf.getvalue(), "jane.docx")
+    assert "jane@example.com" in parsed.raw_text
+    assert "References available on request" in parsed.raw_text
+    assert parsed.contact_info.email == "jane@example.com"
+
+
+def test_pdf_hyperlink_annotation_extracted():
+    import fitz
+    from app.parser.extractor import parse_resume_bytes
+    doc = fitz.open()
+    page = doc.new_page()
+    page.insert_text((72, 72), "Jane Doe Senior SDET Python automation experience summary")
+    page.insert_link({
+        "kind": fitz.LINK_URI,
+        "from": fitz.Rect(72, 90, 200, 110),
+        "uri": "https://www.linkedin.com/in/jane-doe",
+    })
+    content = doc.tobytes()
+    doc.close()
+    parsed = parse_resume_bytes(content, "jane.pdf")
+    assert "https://www.linkedin.com/in/jane-doe" in parsed.raw_text

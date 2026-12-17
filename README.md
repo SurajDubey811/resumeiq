@@ -4,7 +4,7 @@
 [![React](https://img.shields.io/badge/React-18+-61DAFB.svg?logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6+-3178C6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4+-38B2AC.svg?logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
-[![Pytest](https://img.shields.io/badge/Pytest-28_Passed-success.svg?logo=pytest&logoColor=white)](https://docs.pytest.org)
+[![Pytest](https://img.shields.io/badge/Pytest-36_Passed-success.svg?logo=pytest&logoColor=white)](https://docs.pytest.org)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A production-minded, local-first web application that analyzes resumes for Applicant Tracking System (ATS) compatibility. ResumeIQ delivers an explainable score out of 100, exact and synonym keyword matching, formatting risk detection, evidence-backed deductions, and a side-by-side improvement studio with strict factual safeguards.
@@ -75,14 +75,20 @@ resumeiq/
 │   │   │   ├── provider.py             # Abstract AI provider interface
 │   │   │   ├── mock_provider.py        # Layer A: Local rule-based rewriter (offline)
 │   │   │   └── gemini_provider.py      # Layer B: Optional AI assistant with fallback
+│   │   ├── generator/
+│   │   │   └── exporter.py             # PDF/DOCX export of accepted changes
 │   │   └── utils/
-│   │       └── logger.py               # Privacy-preserving logger (masks PII)
+│   │       ├── logger.py               # Privacy-preserving logger (masks PII)
+│   │       └── rate_limit.py           # Per-IP rate limiting
 │   ├── tests/
 │   │   ├── test_parser.py              # Parsing, corruption, size & scanned tests
 │   │   ├── test_engine.py              # Determinism, boundary & keyword tests
 │   │   ├── test_ai_provider.py         # Rewriter & fallback tests
-│   │   └── test_static_serving.py      # Single-service SPA mount tests
-│   └── requirements.txt
+│   │   ├── test_export.py              # PDF/DOCX export tests
+│   │   ├── test_hardening.py           # Rate limit, input limits & model tests
+│   │   └── test_static_serving.py      # SPA mount & path-traversal tests
+│   ├── requirements.txt                # Production dependencies
+│   └── requirements-dev.txt            # + pytest for development/CI
 ├── frontend/
 │   ├── src/
 │   │   ├── components/                 # ScoreGauge, DimensionCard, KeywordExplorer, etc.
@@ -164,7 +170,7 @@ Open **http://localhost:8000**.
 
 ## Running Automated Tests
 
-Run the full pytest suite (28 comprehensive unit & integration tests):
+Run the full pytest suite (36 comprehensive unit & integration tests). Install dev dependencies first: `pip install -r backend/requirements-dev.txt` (production `backend/requirements.txt` excludes test tooling).
 ```bash
 PYTHONPATH=backend .venv/bin/pytest backend/tests/ -v
 ```
@@ -204,7 +210,7 @@ ResumeIQ's single-service architecture makes it exceptionally simple to deploy t
 ### Deploying to Render in 3 Steps:
 1. Connect your GitHub repository to Render.
 2. Select **New Web Service** -> **Environment: Docker**.
-3. Set the health check path to `/api/health` and port to `8000`. Deploy!
+3. Set the health check path to `/api/health`. The container honours the `$PORT` environment variable injected by the host (default 8000). Deploy!
 
 ---
 
@@ -213,4 +219,5 @@ ResumeIQ's single-service architecture makes it exceptionally simple to deploy t
 - **Ephemeral In-Memory Handling:** Resumes are processed in memory and released immediately. No uploaded resume files are saved to disk or persistent databases.
 - **PII Scrubbing:** Application logs automatically mask emails and phone numbers. Raw resume text is never output to server logs.
 - **No Hallucinated Credentials:** The improvement engine operates on factual grounding. It will never invent past employers, fake job titles, fabricated dates, or unearned academic degrees.
+- **Rate Limiting:** Per-IP limits (sliding 60-second window): parse 20/min, analyze 60/min, improve 20/min, export 20/min. Uploads are streamed and aborted past 10MB; request text fields are length-capped.
 - **Explicit AI Consent:** ResumeIQ defaults to 100% offline rule-based scoring (Layer A). External AI processing (Layer B) is only invoked if explicitly opted-in by the user and an API key is configured.

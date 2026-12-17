@@ -1,0 +1,3523 @@
+{
+  "sample_jd": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 156,
+      "raw_text": "Alex Mercer\nalex.mercer@example.com | (555) 987-6543 | linkedin.com/in/alexmercer | github.com/alexmercer\nNew York, NY\n\nProfessional Summary\nResults-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications.\n\nTechnical Skills\nPython, FastAPI, TypeScript, React, Docker, Kubernetes, AWS, PostgreSQL, Redis, CI/CD, Git\n\nWork Experience\nSenior Software Engineer - CloudScale Inc. (2021 - Present)\n\u2022 Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.\n\u2022 Spearheaded database query optimization for PostgreSQL and Redis, saving $40,000 in monthly infrastructure expenses.\n\u2022 Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.\n\nSoftware Engineer - NextGen Apps (2018 - 2021)\n\u2022 Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.\n\u2022 Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours.\n\nEducation\nBachelor of Science in Computer Science - Columbia University (2018)",
+      "contact_info": {
+        "email": "alex.mercer@example.com",
+        "phone": "(555) 987-6543",
+        "linkedin": "https://linkedin.com/in/alexmercer",
+        "github": "https://github.com/alexmercer",
+        "location": "New York, NY",
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Alex Mercer\nalex.mercer@example.com | (555) 987-6543 | linkedin.com/in/alexmercer | github.com/alexmercer\nNew York, NY",
+          "bullets": []
+        },
+        {
+          "name": "summary",
+          "raw_title": "Professional Summary",
+          "content": "Results-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications.",
+          "bullets": [
+            "Results-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications."
+          ]
+        },
+        {
+          "name": "skills",
+          "raw_title": "Technical Skills",
+          "content": "Python, FastAPI, TypeScript, React, Docker, Kubernetes, AWS, PostgreSQL, Redis, CI/CD, Git",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Work Experience",
+          "content": "Senior Software Engineer - CloudScale Inc. (2021 - Present)\n\u2022 Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.\n\u2022 Spearheaded database query optimization for PostgreSQL and Redis, saving $40,000 in monthly infrastructure expenses.\n\u2022 Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.\n\nSoftware Engineer - NextGen Apps (2018 - 2021)\n\u2022 Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.\n\u2022 Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours.",
+          "bullets": [
+            "Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.",
+            "Spearheaded database query optimization for PostgreSQL and Redis, saving $40,000 in monthly infrastructure expenses.",
+            "Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.",
+            "Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.",
+            "Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours."
+          ]
+        },
+        {
+          "name": "education",
+          "raw_title": "Education",
+          "content": "Bachelor of Science in Computer Science - Columbia University (2018)",
+          "bullets": []
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 93,
+      "tier": "Strong",
+      "mode": "job_matched",
+      "mode_description": "Job-Specific Fit Mode: Scored against the requirements and target keywords of the supplied job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 23.4,
+          "max_points": 30.0,
+          "score_percentage": 78.0,
+          "status": "good",
+          "summary": "Scored 23.4/30.0 based on skill coverage.",
+          "evidence": [
+            "Matched 9 out of 12 key skills (9 exact, 0 via synonyms)."
+          ],
+          "deductions": [
+            {
+              "points_lost": 2.8,
+              "reason": "Missing 1 required skills from job description",
+              "evidence": "Target role specifically lists: Backend",
+              "fix_suggestion": "Integrate authentic examples of Backend into your skills and project bullets."
+            }
+          ],
+          "recommendations": [
+            "Integrate authentic examples of Backend into your skills and project bullets."
+          ]
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 25.0,
+          "max_points": 25.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Experience scored 25.0/25.0 points based on 8.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~8.0 estimated years of experience.",
+            "Contains 5 detailed experience bullet points.",
+            "Meets or exceeds required experience: 8.0 years found vs 5 years required."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 15.0,
+          "max_points": 15.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Education scored 15.0/15.0 points.",
+          "evidence": [
+            "Identified education credential: Bachelor.",
+            "Meets education requirement (Bachelor meets or exceeds Bachelor)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Measurable impact scored 10.0/10.0 points (3 metrics in 5 bullets).",
+          "evidence": [
+            "Strong action verb usage: 5/5 bullets start with proactive impact verbs.",
+            "Quantifiable impact demonstrated in 3/5 bullets (e.g., $40,000, 15M, 6 engineers)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Structure scored 10.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Complete contact details found (email and phone number verified).",
+            "Standard section recognized: Work Experience.",
+            "Standard section recognized: Skills / Technologies.",
+            "Standard section recognized: Education.",
+            "Professional Summary / Profile section included."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "ATS readability scored 10.0/10.0 points.",
+          "evidence": [
+            "Optimal word count: 156 words across 1 page(s).",
+            "Clean formatting with standard ATS-friendly structure and no column/table hazards detected."
+          ],
+          "deductions": [],
+          "recommendations": []
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 12,
+        "matched_exact": [
+          {
+            "skill": "Cloud",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Typescript",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Python",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Docker",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Postgresql",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Fastapi",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Kubernetes",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Aws",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Redis",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          }
+        ],
+        "matched_synonyms": [],
+        "missing_required": [
+          {
+            "skill": "Backend",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          }
+        ],
+        "missing_preferred": [
+          {
+            "skill": "Caching",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Frontend",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          }
+        ],
+        "other_resume_skills": [
+          "Api",
+          "Cd",
+          "Ci",
+          "Ci/Cd",
+          "Full Stack",
+          "Git",
+          "Microservices",
+          "React"
+        ]
+      },
+      "strengths": [
+        "Relevant Experience & Responsibilities: Experience scored 25.0/25.0 points based on 8.0 estimated years and role depth.",
+        "Education & Qualifications: Education scored 15.0/15.0 points.",
+        "Measurable Achievements & Impact: Measurable impact scored 10.0/10.0 points (3 metrics in 5 bullets).",
+        "Resume Structure & Section Completeness: Structure scored 10.0/10.0 points based on section completeness.",
+        "ATS Readability & Formatting: ATS readability scored 10.0/10.0 points."
+      ],
+      "areas_for_improvement": [],
+      "prioritized_action_items": [
+        {
+          "id": "b0fc859e",
+          "priority": "Medium",
+          "category": "Skills & Keyword Alignment",
+          "title": "Missing 1 required skills from job description",
+          "explanation": "Target role specifically lists: Backend (Deduction: -2.8 pts)",
+          "example_fix": "Integrate authentic examples of Backend into your skills and project bullets.",
+          "suggested_revision": null
+        }
+      ],
+      "ats_formatting_warnings": [],
+      "job_comparison": {
+        "job_title_detected": null,
+        "seniority_match": "Resume: Senior / Target: Senior",
+        "years_experience_required": 5,
+        "years_experience_found": 8.0,
+        "degree_required": "Bachelor",
+        "degree_found": "Bachelor",
+        "key_responsibilities_matched": [],
+        "key_responsibilities_missing": []
+      }
+    },
+    "suggestions": [
+      {
+        "id": "9524083d",
+        "section": "Work Experience",
+        "original_text": "Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.",
+        "suggested_text": "Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%, reducing API response latency by 35% and supporting high-concurrency throughput.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "977ac39f",
+        "section": "Work Experience",
+        "original_text": "Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.",
+        "suggested_text": "Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests, cutting deployment cycle duration by 50% through automated pipeline triggers.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "43d3e057",
+        "section": "Work Experience",
+        "original_text": "Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.",
+        "suggested_text": "Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%, improving client-side rendering speed and boosting user engagement by 20%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "0300cf86",
+        "section": "Work Experience",
+        "original_text": "Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours.",
+        "suggested_text": "Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours, cutting deployment cycle duration by 50% through automated pipeline triggers.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "4e371c37",
+        "section": "Professional Summary",
+        "original_text": "Results-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications.",
+        "suggested_text": "Results-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications Proficient in Backend.",
+        "rationale": "Highlighted key required technologies (Backend) directly in your summary for high ATS keyword ranking.",
+        "category": "Keyword Alignment",
+        "status": "pending"
+      }
+    ]
+  },
+  "sample_resume_only": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 156,
+      "raw_text": "Alex Mercer\nalex.mercer@example.com | (555) 987-6543 | linkedin.com/in/alexmercer | github.com/alexmercer\nNew York, NY\n\nProfessional Summary\nResults-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications.\n\nTechnical Skills\nPython, FastAPI, TypeScript, React, Docker, Kubernetes, AWS, PostgreSQL, Redis, CI/CD, Git\n\nWork Experience\nSenior Software Engineer - CloudScale Inc. (2021 - Present)\n\u2022 Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.\n\u2022 Spearheaded database query optimization for PostgreSQL and Redis, saving $40,000 in monthly infrastructure expenses.\n\u2022 Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.\n\nSoftware Engineer - NextGen Apps (2018 - 2021)\n\u2022 Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.\n\u2022 Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours.\n\nEducation\nBachelor of Science in Computer Science - Columbia University (2018)",
+      "contact_info": {
+        "email": "alex.mercer@example.com",
+        "phone": "(555) 987-6543",
+        "linkedin": "https://linkedin.com/in/alexmercer",
+        "github": "https://github.com/alexmercer",
+        "location": "New York, NY",
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Alex Mercer\nalex.mercer@example.com | (555) 987-6543 | linkedin.com/in/alexmercer | github.com/alexmercer\nNew York, NY",
+          "bullets": []
+        },
+        {
+          "name": "summary",
+          "raw_title": "Professional Summary",
+          "content": "Results-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications.",
+          "bullets": [
+            "Results-driven Senior Full Stack Engineer with 6+ years of experience building high-scale distributed systems and cloud-native applications."
+          ]
+        },
+        {
+          "name": "skills",
+          "raw_title": "Technical Skills",
+          "content": "Python, FastAPI, TypeScript, React, Docker, Kubernetes, AWS, PostgreSQL, Redis, CI/CD, Git",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Work Experience",
+          "content": "Senior Software Engineer - CloudScale Inc. (2021 - Present)\n\u2022 Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.\n\u2022 Spearheaded database query optimization for PostgreSQL and Redis, saving $40,000 in monthly infrastructure expenses.\n\u2022 Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.\n\nSoftware Engineer - NextGen Apps (2018 - 2021)\n\u2022 Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.\n\u2022 Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours.",
+          "bullets": [
+            "Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.",
+            "Spearheaded database query optimization for PostgreSQL and Redis, saving $40,000 in monthly infrastructure expenses.",
+            "Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.",
+            "Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.",
+            "Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours."
+          ]
+        },
+        {
+          "name": "education",
+          "raw_title": "Education",
+          "content": "Bachelor of Science in Computer Science - Columbia University (2018)",
+          "bullets": []
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 100,
+      "tier": "Strong",
+      "mode": "resume_only",
+      "mode_description": "General ATS Health Mode: Evaluated for industry-standard ATS parsing compliance, structural completeness, quantifiable impact, and formatting without a specific job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 20.0,
+          "max_points": 20.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Scored 20.0/20.0 based on skill coverage.",
+          "evidence": [
+            "Comprehensive technical skill catalog: 17 relevant proficiencies detected."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 25.0,
+          "max_points": 25.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Experience scored 25.0/25.0 points based on 8.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~8.0 estimated years of experience.",
+            "Contains 5 detailed experience bullet points."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 15.0,
+          "max_points": 15.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Education scored 15.0/15.0 points.",
+          "evidence": [
+            "Identified education credential: Bachelor."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 20.0,
+          "max_points": 20.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Measurable impact scored 20.0/20.0 points (3 metrics in 5 bullets).",
+          "evidence": [
+            "Strong action verb usage: 5/5 bullets start with proactive impact verbs.",
+            "Quantifiable impact demonstrated in 3/5 bullets (e.g., $40,000, 15M, 6 engineers)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Structure scored 10.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Complete contact details found (email and phone number verified).",
+            "Standard section recognized: Work Experience.",
+            "Standard section recognized: Skills / Technologies.",
+            "Standard section recognized: Education.",
+            "Professional Summary / Profile section included."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "ATS readability scored 10.0/10.0 points.",
+          "evidence": [
+            "Optimal word count: 156 words across 1 page(s).",
+            "Clean formatting with standard ATS-friendly structure and no column/table hazards detected."
+          ],
+          "deductions": [],
+          "recommendations": []
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 17,
+        "matched_exact": [
+          {
+            "skill": "Ci/Cd",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 3
+          },
+          {
+            "skill": "Git",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 3
+          },
+          {
+            "skill": "Typescript",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "React",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Postgresql",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Redis",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Docker",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Fastapi",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Microservices",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Cloud",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Python",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Aws",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Kubernetes",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Api",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Ci",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Full Stack",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Cd",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          }
+        ],
+        "matched_synonyms": [],
+        "missing_required": [],
+        "missing_preferred": [],
+        "other_resume_skills": [
+          "Python",
+          "Typescript",
+          "React",
+          "Postgresql",
+          "Redis",
+          "Aws",
+          "Docker",
+          "Kubernetes",
+          "Ci/Cd",
+          "Git",
+          "Fastapi",
+          "Microservices",
+          "Api",
+          "Ci",
+          "Cloud",
+          "Full Stack",
+          "Cd"
+        ]
+      },
+      "strengths": [
+        "Skills & Keyword Alignment: Scored 20.0/20.0 based on skill coverage.",
+        "Relevant Experience & Responsibilities: Experience scored 25.0/25.0 points based on 8.0 estimated years and role depth.",
+        "Education & Qualifications: Education scored 15.0/15.0 points.",
+        "Measurable Achievements & Impact: Measurable impact scored 20.0/20.0 points (3 metrics in 5 bullets).",
+        "Resume Structure & Section Completeness: Structure scored 10.0/10.0 points based on section completeness.",
+        "ATS Readability & Formatting: ATS readability scored 10.0/10.0 points."
+      ],
+      "areas_for_improvement": [],
+      "prioritized_action_items": [],
+      "ats_formatting_warnings": [],
+      "job_comparison": null
+    },
+    "suggestions": [
+      {
+        "id": "a54b2372",
+        "section": "Work Experience",
+        "original_text": "Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%.",
+        "suggested_text": "Architected cloud-native microservices using FastAPI and Docker, reducing API response latency by 35%, reducing API response latency by 35% and supporting high-concurrency throughput.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "02c310dc",
+        "section": "Work Experience",
+        "original_text": "Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests.",
+        "suggested_text": "Led a distributed team of 6 engineers to launch a real-time event streaming pipeline processing 15M daily requests, cutting deployment cycle duration by 50% through automated pipeline triggers.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "cf89ee93",
+        "section": "Work Experience",
+        "original_text": "Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%.",
+        "suggested_text": "Developed responsive web user interfaces in React and TypeScript, boosting customer conversion by 22%, improving client-side rendering speed and boosting user engagement by 20%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "0e86a5fd",
+        "section": "Work Experience",
+        "original_text": "Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours.",
+        "suggested_text": "Automated continuous integration and deployment with GitHub Actions, cutting release cycles from 3 days to 4 hours, cutting deployment cycle duration by 50% through automated pipeline triggers.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      }
+    ]
+  },
+  "strong_jd": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 160,
+      "raw_text": "Priya Nair\npriya.nair@example.com | +1 (415) 555-0132 | linkedin.com/in/priyanair | github.com/priyanair\nSeattle, WA\n\nProfessional Summary\nSenior Backend Engineer with 8+ years of experience designing distributed systems, APIs and cloud platforms.\n\nTechnical Skills\nPython, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, Terraform, CI/CD, Kafka, React, TypeScript\n\nWork Experience\nSenior Backend Engineer - DataPlatform Inc. (2020 - Present)\n\u2022 Architected event-driven microservices with FastAPI and Kafka processing 40M events daily, reducing p99 latency by 180 ms.\n\u2022 Spearheaded Kubernetes migration on AWS, cutting infrastructure spend by $25,000 monthly.\n\u2022 Mentored a team of 5 engineers and led design reviews for distributed systems.\n\u2022 Automated CI/CD pipelines with GitHub Actions, reducing release time from 2 hours to 20 minutes.\n\nBackend Engineer - FinServe (2017 - 2020)\n\u2022 Developed REST APIs in Python and PostgreSQL serving 2M users.\n\u2022 Optimized database queries and Redis caching, improving throughput 3x.\n\nEducation\nMaster of Science in Computer Science - University of Washington (2017)\n\nCertifications\nAWS Certified Solutions Architect",
+      "contact_info": {
+        "email": "priya.nair@example.com",
+        "phone": "+1 (415) 555-0132",
+        "linkedin": "https://linkedin.com/in/priyanair",
+        "github": "https://github.com/priyanair",
+        "location": "Seattle, WA",
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Priya Nair\npriya.nair@example.com | +1 (415) 555-0132 | linkedin.com/in/priyanair | github.com/priyanair\nSeattle, WA",
+          "bullets": []
+        },
+        {
+          "name": "summary",
+          "raw_title": "Professional Summary",
+          "content": "Senior Backend Engineer with 8+ years of experience designing distributed systems, APIs and cloud platforms.",
+          "bullets": [
+            "Senior Backend Engineer with 8+ years of experience designing distributed systems, APIs and cloud platforms."
+          ]
+        },
+        {
+          "name": "skills",
+          "raw_title": "Technical Skills",
+          "content": "Python, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, Terraform, CI/CD, Kafka, React, TypeScript",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Work Experience",
+          "content": "Senior Backend Engineer - DataPlatform Inc. (2020 - Present)\n\u2022 Architected event-driven microservices with FastAPI and Kafka processing 40M events daily, reducing p99 latency by 180 ms.\n\u2022 Spearheaded Kubernetes migration on AWS, cutting infrastructure spend by $25,000 monthly.\n\u2022 Mentored a team of 5 engineers and led design reviews for distributed systems.\n\u2022 Automated CI/CD pipelines with GitHub Actions, reducing release time from 2 hours to 20 minutes.\n\nBackend Engineer - FinServe (2017 - 2020)\n\u2022 Developed REST APIs in Python and PostgreSQL serving 2M users.\n\u2022 Optimized database queries and Redis caching, improving throughput 3x.",
+          "bullets": [
+            "Architected event-driven microservices with FastAPI and Kafka processing 40M events daily, reducing p99 latency by 180 ms.",
+            "Spearheaded Kubernetes migration on AWS, cutting infrastructure spend by $25,000 monthly.",
+            "Mentored a team of 5 engineers and led design reviews for distributed systems.",
+            "Automated CI/CD pipelines with GitHub Actions, reducing release time from 2 hours to 20 minutes.",
+            "Developed REST APIs in Python and PostgreSQL serving 2M users.",
+            "Optimized database queries and Redis caching, improving throughput 3x."
+          ]
+        },
+        {
+          "name": "education",
+          "raw_title": "Education",
+          "content": "Master of Science in Computer Science - University of Washington (2017)",
+          "bullets": []
+        },
+        {
+          "name": "certifications",
+          "raw_title": "Certifications",
+          "content": "AWS Certified Solutions Architect",
+          "bullets": []
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 100,
+      "tier": "Strong",
+      "mode": "job_matched",
+      "mode_description": "Job-Specific Fit Mode: Scored against the requirements and target keywords of the supplied job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 30.0,
+          "max_points": 30.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Scored 30.0/30.0 based on skill coverage.",
+          "evidence": [
+            "Matched 12 out of 12 key skills (12 exact, 0 via synonyms)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 25.0,
+          "max_points": 25.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Experience scored 25.0/25.0 points based on 9.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~9.0 estimated years of experience.",
+            "Contains 6 detailed experience bullet points.",
+            "Meets or exceeds required experience: 9.0 years found vs 6 years required."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 15.0,
+          "max_points": 15.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Education scored 15.0/15.0 points.",
+          "evidence": [
+            "Professional certifications or licensures identified.",
+            "Identified education credential: Master.",
+            "Meets education requirement (Master meets or exceeds Master)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Measurable impact scored 10.0/10.0 points (6 metrics in 6 bullets).",
+          "evidence": [
+            "Strong action verb usage: 6/6 bullets start with proactive impact verbs.",
+            "Quantifiable impact demonstrated in 6/6 bullets (e.g., 180 ms, 40M, $25,000 m)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Structure scored 10.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Complete contact details found (email and phone number verified).",
+            "Standard section recognized: Work Experience.",
+            "Standard section recognized: Skills / Technologies.",
+            "Standard section recognized: Education.",
+            "Professional Summary / Profile section included."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "ATS readability scored 10.0/10.0 points.",
+          "evidence": [
+            "Optimal word count: 160 words across 1 page(s).",
+            "Clean formatting with standard ATS-friendly structure and no column/table hazards detected."
+          ],
+          "deductions": [],
+          "recommendations": []
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 12,
+        "matched_exact": [
+          {
+            "skill": "Terraform",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Cloud",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Kafka",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Python",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Caching",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Docker",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Postgresql",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Fastapi",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Kubernetes",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Aws",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 3
+          },
+          {
+            "skill": "Redis",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Backend",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 3
+          }
+        ],
+        "matched_synonyms": [],
+        "missing_required": [],
+        "missing_preferred": [],
+        "other_resume_skills": [
+          "Cd",
+          "Ci",
+          "Ci/Cd",
+          "Git",
+          "Microservices",
+          "React",
+          "Rest",
+          "Typescript"
+        ]
+      },
+      "strengths": [
+        "Skills & Keyword Alignment: Scored 30.0/30.0 based on skill coverage.",
+        "Relevant Experience & Responsibilities: Experience scored 25.0/25.0 points based on 9.0 estimated years and role depth.",
+        "Education & Qualifications: Education scored 15.0/15.0 points.",
+        "Measurable Achievements & Impact: Measurable impact scored 10.0/10.0 points (6 metrics in 6 bullets).",
+        "Resume Structure & Section Completeness: Structure scored 10.0/10.0 points based on section completeness.",
+        "ATS Readability & Formatting: ATS readability scored 10.0/10.0 points."
+      ],
+      "areas_for_improvement": [],
+      "prioritized_action_items": [],
+      "ats_formatting_warnings": [],
+      "job_comparison": {
+        "job_title_detected": null,
+        "seniority_match": "Resume: Senior / Target: Senior",
+        "years_experience_required": 6,
+        "years_experience_found": 9.0,
+        "degree_required": "Master",
+        "degree_found": "Master",
+        "key_responsibilities_matched": [],
+        "key_responsibilities_missing": []
+      }
+    },
+    "suggestions": [
+      {
+        "id": "ce32de3c",
+        "section": "Work Experience",
+        "original_text": "Architected event-driven microservices with FastAPI and Kafka processing 40M events daily, reducing p99 latency by 180 ms.",
+        "suggested_text": "Architected event-driven microservices with FastAPI and Kafka processing 40M events daily, reducing p99 latency by 180 ms, reducing API response latency by 35% and supporting high-concurrency throughput.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "fbe745e0",
+        "section": "Work Experience",
+        "original_text": "Mentored a team of 5 engineers and led design reviews for distributed systems.",
+        "suggested_text": "Mentored a team of 5 engineers and led design reviews for distributed systems, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "f18db11c",
+        "section": "Work Experience",
+        "original_text": "Automated CI/CD pipelines with GitHub Actions, reducing release time from 2 hours to 20 minutes.",
+        "suggested_text": "Automated CI/CD pipelines with GitHub Actions, reducing release time from 2 hours to 20 minutes, cutting deployment cycle duration by 50% through automated pipeline triggers.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "f2cb7a9f",
+        "section": "Work Experience",
+        "original_text": "Developed REST APIs in Python and PostgreSQL serving 2M users.",
+        "suggested_text": "Developed REST APIs in Python and PostgreSQL serving 2M users, reducing API response latency by 35% and supporting high-concurrency throughput.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      }
+    ]
+  },
+  "weak_jd": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 28,
+      "raw_text": "Bob Smith\nbob@example.com\n\nExperience\nWorked at a company doing software stuff for a while.\nResponsible for fixing bugs and helping the team.\nWorked on various projects as needed.",
+      "contact_info": {
+        "email": "bob@example.com",
+        "phone": null,
+        "linkedin": null,
+        "github": null,
+        "location": null,
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Bob Smith\nbob@example.com",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Experience",
+          "content": "Worked at a company doing software stuff for a while.\nResponsible for fixing bugs and helping the team.\nWorked on various projects as needed.",
+          "bullets": [
+            "Worked at a company doing software stuff for a while.",
+            "Responsible for fixing bugs and helping the team.",
+            "Worked on various projects as needed."
+          ]
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 50,
+      "tier": "Fair",
+      "mode": "job_matched",
+      "mode_description": "Job-Specific Fit Mode: Scored against the requirements and target keywords of the supplied job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 7.5,
+          "max_points": 30.0,
+          "score_percentage": 25.0,
+          "status": "needs_improvement",
+          "summary": "Scored 7.5/30.0 based on skill coverage.",
+          "evidence": [
+            "Matched 0 out of 4 key skills (0 exact, 0 via synonyms)."
+          ],
+          "deductions": [
+            {
+              "points_lost": 22.5,
+              "reason": "Missing 4 required skills from job description",
+              "evidence": "Target role specifically lists: Kubernetes, Python, Docker, Aws",
+              "fix_suggestion": "Integrate authentic examples of Kubernetes, Python, Docker into your skills and project bullets."
+            }
+          ],
+          "recommendations": [
+            "Integrate authentic examples of Kubernetes, Python, Docker into your skills and project bullets."
+          ]
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 19.0,
+          "max_points": 25.0,
+          "score_percentage": 76.0,
+          "status": "good",
+          "summary": "Experience scored 19.0/25.0 points based on 2.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~2.0 estimated years of experience.",
+            "Contains 3 detailed experience bullet points."
+          ],
+          "deductions": [
+            {
+              "points_lost": 6.0,
+              "reason": "Years of experience gap (2.0 yrs found vs 5+ yrs requested)",
+              "evidence": "Job requires 5+ years; resume shows approximately 2.0 years.",
+              "fix_suggestion": "Highlight freelance, academic, or earlier projects that contribute toward the 5-year requirement."
+            }
+          ],
+          "recommendations": [
+            "Highlight freelance, academic, or earlier projects that contribute toward the 5-year requirement."
+          ]
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 9.0,
+          "max_points": 15.0,
+          "score_percentage": 60.0,
+          "status": "good",
+          "summary": "Education scored 9.0/15.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 6.0,
+              "reason": "Missing Education section or identifiable degree",
+              "evidence": "No clear educational degree or Education section was detected.",
+              "fix_suggestion": "Add a dedicated 'Education' section stating your institution, degree title, and graduation year."
+            }
+          ],
+          "recommendations": [
+            "Add a dedicated 'Education' section stating your institution, degree title, and graduation year."
+          ]
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 4.0,
+          "max_points": 10.0,
+          "score_percentage": 40.0,
+          "status": "needs_improvement",
+          "summary": "Measurable impact scored 4.0/10.0 points (0 metrics in 3 bullets).",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 2.5,
+              "reason": "Passive role descriptions",
+              "evidence": "Only 0 of 3 bullets begin with strong action verbs.",
+              "fix_suggestion": "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'."
+            },
+            {
+              "points_lost": 3.5,
+              "reason": "Lack of quantifiable metrics or business impact",
+              "evidence": "Few or no numeric figures, percentage improvements, or scale indicators were found in your bullets.",
+              "fix_suggestion": "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'."
+            }
+          ],
+          "recommendations": [
+            "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'.",
+            "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'."
+          ]
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 3.0,
+          "max_points": 10.0,
+          "score_percentage": 30.0,
+          "status": "needs_improvement",
+          "summary": "Structure scored 3.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Standard section recognized: Work Experience."
+          ],
+          "deductions": [
+            {
+              "points_lost": 2.0,
+              "reason": "Missing vital contact details: Phone number",
+              "evidence": "Could not extract Phone number from the header.",
+              "fix_suggestion": "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers)."
+            },
+            {
+              "points_lost": 2.0,
+              "reason": "Missing standard section: Skills / Technologies",
+              "evidence": "No section corresponding to 'Skills / Technologies' was recognized by standard ATS header heuristics.",
+              "fix_suggestion": "Add a distinct section header titled 'Skills / Technologies'."
+            },
+            {
+              "points_lost": 2.0,
+              "reason": "Missing standard section: Education",
+              "evidence": "No section corresponding to 'Education' was recognized by standard ATS header heuristics.",
+              "fix_suggestion": "Add a distinct section header titled 'Education'."
+            },
+            {
+              "points_lost": 1.0,
+              "reason": "No Professional Summary section",
+              "evidence": "A short introductory profile or summary helps both ATS and recruiters quickly grasp your level.",
+              "fix_suggestion": "Include a 2-3 sentence 'Professional Summary' at the top of your resume."
+            }
+          ],
+          "recommendations": [
+            "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers).",
+            "Add a distinct section header titled 'Skills / Technologies'.",
+            "Add a distinct section header titled 'Education'.",
+            "Include a 2-3 sentence 'Professional Summary' at the top of your resume."
+          ]
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 7.0,
+          "max_points": 10.0,
+          "score_percentage": 70.0,
+          "status": "good",
+          "summary": "ATS readability scored 7.0/10.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 3.0,
+              "reason": "Resume is excessively brief",
+              "evidence": "Total word count is only 28 words.",
+              "fix_suggestion": "Expand upon your responsibilities, technologies, and achievements."
+            }
+          ],
+          "recommendations": [
+            "Expand upon your responsibilities, technologies, and achievements."
+          ]
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 4,
+        "matched_exact": [],
+        "matched_synonyms": [],
+        "missing_required": [
+          {
+            "skill": "Kubernetes",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Python",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Docker",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Aws",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          }
+        ],
+        "missing_preferred": [],
+        "other_resume_skills": []
+      },
+      "strengths": [],
+      "areas_for_improvement": [
+        "Skills & Keyword Alignment: Scored 7.5/30.0 based on skill coverage.",
+        "Education & Qualifications: Education scored 9.0/15.0 points.",
+        "Measurable Achievements & Impact: Measurable impact scored 4.0/10.0 points (0 metrics in 3 bullets).",
+        "Resume Structure & Section Completeness: Structure scored 3.0/10.0 points based on section completeness."
+      ],
+      "prioritized_action_items": [
+        {
+          "id": "2981ed74",
+          "priority": "High",
+          "category": "Skills & Keyword Alignment",
+          "title": "Missing 4 required skills from job description",
+          "explanation": "Target role specifically lists: Kubernetes, Python, Docker, Aws (Deduction: -22.5 pts)",
+          "example_fix": "Integrate authentic examples of Kubernetes, Python, Docker into your skills and project bullets.",
+          "suggested_revision": null
+        },
+        {
+          "id": "955ae88f",
+          "priority": "High",
+          "category": "Relevant Experience & Responsibilities",
+          "title": "Years of experience gap (2.0 yrs found vs 5+ yrs requested)",
+          "explanation": "Job requires 5+ years; resume shows approximately 2.0 years. (Deduction: -6.0 pts)",
+          "example_fix": "Highlight freelance, academic, or earlier projects that contribute toward the 5-year requirement.",
+          "suggested_revision": null
+        },
+        {
+          "id": "a04ebff1",
+          "priority": "High",
+          "category": "Education & Qualifications",
+          "title": "Missing Education section or identifiable degree",
+          "explanation": "No clear educational degree or Education section was detected. (Deduction: -6.0 pts)",
+          "example_fix": "Add a dedicated 'Education' section stating your institution, degree title, and graduation year.",
+          "suggested_revision": null
+        },
+        {
+          "id": "31ceb9e8",
+          "priority": "Medium",
+          "category": "Measurable Achievements & Impact",
+          "title": "Passive role descriptions",
+          "explanation": "Only 0 of 3 bullets begin with strong action verbs. (Deduction: -2.5 pts)",
+          "example_fix": "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "95974ac0",
+          "priority": "Medium",
+          "category": "Measurable Achievements & Impact",
+          "title": "Lack of quantifiable metrics or business impact",
+          "explanation": "Few or no numeric figures, percentage improvements, or scale indicators were found in your bullets. (Deduction: -3.5 pts)",
+          "example_fix": "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "8f6ce83c",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing vital contact details: Phone number",
+          "explanation": "Could not extract Phone number from the header. (Deduction: -2.0 pts)",
+          "example_fix": "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers).",
+          "suggested_revision": null
+        },
+        {
+          "id": "575f73ef",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing standard section: Skills / Technologies",
+          "explanation": "No section corresponding to 'Skills / Technologies' was recognized by standard ATS header heuristics. (Deduction: -2.0 pts)",
+          "example_fix": "Add a distinct section header titled 'Skills / Technologies'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "c580c569",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing standard section: Education",
+          "explanation": "No section corresponding to 'Education' was recognized by standard ATS header heuristics. (Deduction: -2.0 pts)",
+          "example_fix": "Add a distinct section header titled 'Education'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "3815e1d0",
+          "priority": "Medium",
+          "category": "ATS Readability & Formatting",
+          "title": "Resume is excessively brief",
+          "explanation": "Total word count is only 28 words. (Deduction: -3.0 pts)",
+          "example_fix": "Expand upon your responsibilities, technologies, and achievements.",
+          "suggested_revision": null
+        },
+        {
+          "id": "a85f58b1",
+          "priority": "Low",
+          "category": "Resume Structure & Section Completeness",
+          "title": "No Professional Summary section",
+          "explanation": "A short introductory profile or summary helps both ATS and recruiters quickly grasp your level. (Deduction: -1.0 pts)",
+          "example_fix": "Include a 2-3 sentence 'Professional Summary' at the top of your resume.",
+          "suggested_revision": null
+        }
+      ],
+      "ats_formatting_warnings": [],
+      "job_comparison": {
+        "job_title_detected": null,
+        "seniority_match": "Professional",
+        "years_experience_required": 5,
+        "years_experience_found": 2.0,
+        "degree_required": "Bachelor",
+        "degree_found": null,
+        "key_responsibilities_matched": [],
+        "key_responsibilities_missing": []
+      }
+    },
+    "suggestions": [
+      {
+        "id": "06dacc83",
+        "section": "Experience",
+        "original_text": "Worked at a company doing software stuff for a while.",
+        "suggested_text": "Worked at a company doing software stuff for a while, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "4fa8e77c",
+        "section": "Experience",
+        "original_text": "Responsible for fixing bugs and helping the team.",
+        "suggested_text": "Spearheaded fixing bugs and helping the team, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Replaced passive role description ('responsible for/worked on') with an active, leadership-focused verb and outcome-driven framing.",
+        "category": "Action Verbs & Impact",
+        "status": "pending"
+      },
+      {
+        "id": "1901ffeb",
+        "section": "Experience",
+        "original_text": "Worked on various projects as needed.",
+        "suggested_text": "Engineered various projects as needed, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Replaced passive role description ('responsible for/worked on') with an active, leadership-focused verb and outcome-driven framing.",
+        "category": "Action Verbs & Impact",
+        "status": "pending"
+      }
+    ]
+  },
+  "missing_sections": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 41,
+      "raw_text": "Jane Doe\njane.doe@example.com\n\nWork Experience\nSoftware Engineer - Acme Corp (2019 - Present)\n\u2022 Developed internal tools in Python for the operations team.\n\u2022 Built reporting dashboards used by 200 users across departments.\n\u2022 Automated spreadsheet workflows, saving 10 hours weekly.",
+      "contact_info": {
+        "email": "jane.doe@example.com",
+        "phone": null,
+        "linkedin": null,
+        "github": null,
+        "location": null,
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Jane Doe\njane.doe@example.com",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Work Experience",
+          "content": "Software Engineer - Acme Corp (2019 - Present)\n\u2022 Developed internal tools in Python for the operations team.\n\u2022 Built reporting dashboards used by 200 users across departments.\n\u2022 Automated spreadsheet workflows, saving 10 hours weekly.",
+          "bullets": [
+            "Developed internal tools in Python for the operations team.",
+            "Built reporting dashboards used by 200 users across departments.",
+            "Automated spreadsheet workflows, saving 10 hours weekly."
+          ]
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 74,
+      "tier": "Good",
+      "mode": "resume_only",
+      "mode_description": "General ATS Health Mode: Evaluated for industry-standard ATS parsing compliance, structural completeness, quantifiable impact, and formatting without a specific job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 10.0,
+          "max_points": 20.0,
+          "score_percentage": 50.0,
+          "status": "needs_improvement",
+          "summary": "Scored 10.0/20.0 based on skill coverage.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 10.0,
+              "reason": "Low technical skill density",
+              "evidence": "Only 1 distinct technology keywords found.",
+              "fix_suggestion": "Add a dedicated Technical Skills section grouping languages, frameworks, cloud tools, and databases."
+            }
+          ],
+          "recommendations": [
+            "Add a dedicated Technical Skills section grouping languages, frameworks, cloud tools, and databases."
+          ]
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 25.0,
+          "max_points": 25.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Experience scored 25.0/25.0 points based on 7.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~7.0 estimated years of experience.",
+            "Contains 3 detailed experience bullet points."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 9.0,
+          "max_points": 15.0,
+          "score_percentage": 60.0,
+          "status": "good",
+          "summary": "Education scored 9.0/15.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 6.0,
+              "reason": "Missing Education section or identifiable degree",
+              "evidence": "No clear educational degree or Education section was detected.",
+              "fix_suggestion": "Add a dedicated 'Education' section stating your institution, degree title, and graduation year."
+            }
+          ],
+          "recommendations": [
+            "Add a dedicated 'Education' section stating your institution, degree title, and graduation year."
+          ]
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 20.0,
+          "max_points": 20.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Measurable impact scored 20.0/20.0 points (2 metrics in 3 bullets).",
+          "evidence": [
+            "Strong action verb usage: 3/3 bullets start with proactive impact verbs.",
+            "Quantifiable impact demonstrated in 2/3 bullets (e.g., 200 users, 10 hours)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 3.0,
+          "max_points": 10.0,
+          "score_percentage": 30.0,
+          "status": "needs_improvement",
+          "summary": "Structure scored 3.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Standard section recognized: Work Experience."
+          ],
+          "deductions": [
+            {
+              "points_lost": 2.0,
+              "reason": "Missing vital contact details: Phone number",
+              "evidence": "Could not extract Phone number from the header.",
+              "fix_suggestion": "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers)."
+            },
+            {
+              "points_lost": 2.0,
+              "reason": "Missing standard section: Skills / Technologies",
+              "evidence": "No section corresponding to 'Skills / Technologies' was recognized by standard ATS header heuristics.",
+              "fix_suggestion": "Add a distinct section header titled 'Skills / Technologies'."
+            },
+            {
+              "points_lost": 2.0,
+              "reason": "Missing standard section: Education",
+              "evidence": "No section corresponding to 'Education' was recognized by standard ATS header heuristics.",
+              "fix_suggestion": "Add a distinct section header titled 'Education'."
+            },
+            {
+              "points_lost": 1.0,
+              "reason": "No Professional Summary section",
+              "evidence": "A short introductory profile or summary helps both ATS and recruiters quickly grasp your level.",
+              "fix_suggestion": "Include a 2-3 sentence 'Professional Summary' at the top of your resume."
+            }
+          ],
+          "recommendations": [
+            "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers).",
+            "Add a distinct section header titled 'Skills / Technologies'.",
+            "Add a distinct section header titled 'Education'.",
+            "Include a 2-3 sentence 'Professional Summary' at the top of your resume."
+          ]
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 7.0,
+          "max_points": 10.0,
+          "score_percentage": 70.0,
+          "status": "good",
+          "summary": "ATS readability scored 7.0/10.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 3.0,
+              "reason": "Resume is excessively brief",
+              "evidence": "Total word count is only 41 words.",
+              "fix_suggestion": "Expand upon your responsibilities, technologies, and achievements."
+            }
+          ],
+          "recommendations": [
+            "Expand upon your responsibilities, technologies, and achievements."
+          ]
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 1,
+        "matched_exact": [
+          {
+            "skill": "Python",
+            "category": "Technical",
+            "importance": "general",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          }
+        ],
+        "matched_synonyms": [],
+        "missing_required": [],
+        "missing_preferred": [],
+        "other_resume_skills": [
+          "Python"
+        ]
+      },
+      "strengths": [
+        "Relevant Experience & Responsibilities: Experience scored 25.0/25.0 points based on 7.0 estimated years and role depth.",
+        "Measurable Achievements & Impact: Measurable impact scored 20.0/20.0 points (2 metrics in 3 bullets)."
+      ],
+      "areas_for_improvement": [
+        "Skills & Keyword Alignment: Scored 10.0/20.0 based on skill coverage.",
+        "Education & Qualifications: Education scored 9.0/15.0 points.",
+        "Resume Structure & Section Completeness: Structure scored 3.0/10.0 points based on section completeness."
+      ],
+      "prioritized_action_items": [
+        {
+          "id": "3870a379",
+          "priority": "High",
+          "category": "Skills & Keyword Alignment",
+          "title": "Low technical skill density",
+          "explanation": "Only 1 distinct technology keywords found. (Deduction: -10.0 pts)",
+          "example_fix": "Add a dedicated Technical Skills section grouping languages, frameworks, cloud tools, and databases.",
+          "suggested_revision": null
+        },
+        {
+          "id": "cdfdeefb",
+          "priority": "High",
+          "category": "Education & Qualifications",
+          "title": "Missing Education section or identifiable degree",
+          "explanation": "No clear educational degree or Education section was detected. (Deduction: -6.0 pts)",
+          "example_fix": "Add a dedicated 'Education' section stating your institution, degree title, and graduation year.",
+          "suggested_revision": null
+        },
+        {
+          "id": "fb461b80",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing vital contact details: Phone number",
+          "explanation": "Could not extract Phone number from the header. (Deduction: -2.0 pts)",
+          "example_fix": "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers).",
+          "suggested_revision": null
+        },
+        {
+          "id": "49f167e7",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing standard section: Skills / Technologies",
+          "explanation": "No section corresponding to 'Skills / Technologies' was recognized by standard ATS header heuristics. (Deduction: -2.0 pts)",
+          "example_fix": "Add a distinct section header titled 'Skills / Technologies'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "ec1dd314",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing standard section: Education",
+          "explanation": "No section corresponding to 'Education' was recognized by standard ATS header heuristics. (Deduction: -2.0 pts)",
+          "example_fix": "Add a distinct section header titled 'Education'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "5370edeb",
+          "priority": "Medium",
+          "category": "ATS Readability & Formatting",
+          "title": "Resume is excessively brief",
+          "explanation": "Total word count is only 41 words. (Deduction: -3.0 pts)",
+          "example_fix": "Expand upon your responsibilities, technologies, and achievements.",
+          "suggested_revision": null
+        },
+        {
+          "id": "d2db6d04",
+          "priority": "Low",
+          "category": "Resume Structure & Section Completeness",
+          "title": "No Professional Summary section",
+          "explanation": "A short introductory profile or summary helps both ATS and recruiters quickly grasp your level. (Deduction: -1.0 pts)",
+          "example_fix": "Include a 2-3 sentence 'Professional Summary' at the top of your resume.",
+          "suggested_revision": null
+        }
+      ],
+      "ats_formatting_warnings": [],
+      "job_comparison": null
+    },
+    "suggestions": [
+      {
+        "id": "ae6f565d",
+        "section": "Work Experience",
+        "original_text": "Developed internal tools in Python for the operations team.",
+        "suggested_text": "Developed internal tools in Python for the operations team, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "d7fa973a",
+        "section": "Work Experience",
+        "original_text": "Built reporting dashboards used by 200 users across departments.",
+        "suggested_text": "Built reporting dashboards used by 200 users across departments, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "3f702268",
+        "section": "Work Experience",
+        "original_text": "Automated spreadsheet workflows, saving 10 hours weekly.",
+        "suggested_text": "Automated spreadsheet workflows, saving 10 hours weekly, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      }
+    ]
+  },
+  "keyword_stuffed": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 74,
+      "raw_text": "Sam Lee\nsam.lee@example.com | (212) 555-0147\n\nTechnical Skills\nPython, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python\n\nWork Experience\nDeveloper - StuffCo (2022 - Present)\n\u2022 Developed Python scripts for data processing tasks.",
+      "contact_info": {
+        "email": "sam.lee@example.com",
+        "phone": "(212) 555-0147",
+        "linkedin": null,
+        "github": null,
+        "location": "Technical Skills\nPython, Python",
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Sam Lee\nsam.lee@example.com | (212) 555-0147",
+          "bullets": []
+        },
+        {
+          "name": "skills",
+          "raw_title": "Technical Skills",
+          "content": "Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python, Python",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Work Experience",
+          "content": "Developer - StuffCo (2022 - Present)\n\u2022 Developed Python scripts for data processing tasks.",
+          "bullets": [
+            "Developed Python scripts for data processing tasks."
+          ]
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 66,
+      "tier": "Fair",
+      "mode": "job_matched",
+      "mode_description": "Job-Specific Fit Mode: Scored against the requirements and target keywords of the supplied job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 15.0,
+          "max_points": 30.0,
+          "score_percentage": 50.0,
+          "status": "needs_improvement",
+          "summary": "Scored 15.0/30.0 based on skill coverage.",
+          "evidence": [
+            "Matched 1 out of 3 key skills (1 exact, 0 via synonyms)."
+          ],
+          "deductions": [
+            {
+              "points_lost": 15.0,
+              "reason": "Missing 2 required skills from job description",
+              "evidence": "Target role specifically lists: Postgresql, Docker",
+              "fix_suggestion": "Integrate authentic examples of Postgresql, Docker into your skills and project bullets."
+            }
+          ],
+          "recommendations": [
+            "Integrate authentic examples of Postgresql, Docker into your skills and project bullets."
+          ]
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 21.0,
+          "max_points": 25.0,
+          "score_percentage": 84.0,
+          "status": "strong",
+          "summary": "Experience scored 21.0/25.0 points based on 4.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~4.0 estimated years of experience."
+          ],
+          "deductions": [
+            {
+              "points_lost": 4.0,
+              "reason": "Insufficient experience bullet points",
+              "evidence": "Found only 1 bullet points in work experience.",
+              "fix_suggestion": "Add 3-5 structured bullet points per role describing your responsibilities and achievements."
+            }
+          ],
+          "recommendations": [
+            "Add 3-5 structured bullet points per role describing your responsibilities and achievements."
+          ]
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 9.0,
+          "max_points": 15.0,
+          "score_percentage": 60.0,
+          "status": "good",
+          "summary": "Education scored 9.0/15.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 6.0,
+              "reason": "Missing Education section or identifiable degree",
+              "evidence": "No clear educational degree or Education section was detected.",
+              "fix_suggestion": "Add a dedicated 'Education' section stating your institution, degree title, and graduation year."
+            }
+          ],
+          "recommendations": [
+            "Add a dedicated 'Education' section stating your institution, degree title, and graduation year."
+          ]
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 6.5,
+          "max_points": 10.0,
+          "score_percentage": 65.0,
+          "status": "good",
+          "summary": "Measurable impact scored 6.5/10.0 points (0 metrics in 1 bullets).",
+          "evidence": [
+            "Strong action verb usage: 1/1 bullets start with proactive impact verbs."
+          ],
+          "deductions": [
+            {
+              "points_lost": 3.5,
+              "reason": "Lack of quantifiable metrics or business impact",
+              "evidence": "Few or no numeric figures, percentage improvements, or scale indicators were found in your bullets.",
+              "fix_suggestion": "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'."
+            }
+          ],
+          "recommendations": [
+            "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'."
+          ]
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 7.0,
+          "max_points": 10.0,
+          "score_percentage": 70.0,
+          "status": "good",
+          "summary": "Structure scored 7.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Complete contact details found (email and phone number verified).",
+            "Standard section recognized: Work Experience.",
+            "Standard section recognized: Skills / Technologies."
+          ],
+          "deductions": [
+            {
+              "points_lost": 2.0,
+              "reason": "Missing standard section: Education",
+              "evidence": "No section corresponding to 'Education' was recognized by standard ATS header heuristics.",
+              "fix_suggestion": "Add a distinct section header titled 'Education'."
+            },
+            {
+              "points_lost": 1.0,
+              "reason": "No Professional Summary section",
+              "evidence": "A short introductory profile or summary helps both ATS and recruiters quickly grasp your level.",
+              "fix_suggestion": "Include a 2-3 sentence 'Professional Summary' at the top of your resume."
+            }
+          ],
+          "recommendations": [
+            "Add a distinct section header titled 'Education'.",
+            "Include a 2-3 sentence 'Professional Summary' at the top of your resume."
+          ]
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 7.0,
+          "max_points": 10.0,
+          "score_percentage": 70.0,
+          "status": "good",
+          "summary": "ATS readability scored 7.0/10.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 3.0,
+              "reason": "Resume is excessively brief",
+              "evidence": "Total word count is only 74 words.",
+              "fix_suggestion": "Expand upon your responsibilities, technologies, and achievements."
+            }
+          ],
+          "recommendations": [
+            "Expand upon your responsibilities, technologies, and achievements."
+          ]
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 3,
+        "matched_exact": [
+          {
+            "skill": "Python",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 51
+          }
+        ],
+        "matched_synonyms": [],
+        "missing_required": [
+          {
+            "skill": "Postgresql",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Docker",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          }
+        ],
+        "missing_preferred": [],
+        "other_resume_skills": []
+      },
+      "strengths": [
+        "Relevant Experience & Responsibilities: Experience scored 21.0/25.0 points based on 4.0 estimated years and role depth."
+      ],
+      "areas_for_improvement": [
+        "Skills & Keyword Alignment: Scored 15.0/30.0 based on skill coverage.",
+        "Education & Qualifications: Education scored 9.0/15.0 points.",
+        "Measurable Achievements & Impact: Measurable impact scored 6.5/10.0 points (0 metrics in 1 bullets)."
+      ],
+      "prioritized_action_items": [
+        {
+          "id": "9da82094",
+          "priority": "High",
+          "category": "Skills & Keyword Alignment",
+          "title": "Missing 2 required skills from job description",
+          "explanation": "Target role specifically lists: Postgresql, Docker (Deduction: -15.0 pts)",
+          "example_fix": "Integrate authentic examples of Postgresql, Docker into your skills and project bullets.",
+          "suggested_revision": null
+        },
+        {
+          "id": "b640fb8e",
+          "priority": "High",
+          "category": "Relevant Experience & Responsibilities",
+          "title": "Insufficient experience bullet points",
+          "explanation": "Found only 1 bullet points in work experience. (Deduction: -4.0 pts)",
+          "example_fix": "Add 3-5 structured bullet points per role describing your responsibilities and achievements.",
+          "suggested_revision": null
+        },
+        {
+          "id": "3e73ec19",
+          "priority": "High",
+          "category": "Education & Qualifications",
+          "title": "Missing Education section or identifiable degree",
+          "explanation": "No clear educational degree or Education section was detected. (Deduction: -6.0 pts)",
+          "example_fix": "Add a dedicated 'Education' section stating your institution, degree title, and graduation year.",
+          "suggested_revision": null
+        },
+        {
+          "id": "69163684",
+          "priority": "Medium",
+          "category": "Measurable Achievements & Impact",
+          "title": "Lack of quantifiable metrics or business impact",
+          "explanation": "Few or no numeric figures, percentage improvements, or scale indicators were found in your bullets. (Deduction: -3.5 pts)",
+          "example_fix": "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "7ceacacc",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing standard section: Education",
+          "explanation": "No section corresponding to 'Education' was recognized by standard ATS header heuristics. (Deduction: -2.0 pts)",
+          "example_fix": "Add a distinct section header titled 'Education'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "5caa09de",
+          "priority": "Medium",
+          "category": "ATS Readability & Formatting",
+          "title": "Resume is excessively brief",
+          "explanation": "Total word count is only 74 words. (Deduction: -3.0 pts)",
+          "example_fix": "Expand upon your responsibilities, technologies, and achievements.",
+          "suggested_revision": null
+        },
+        {
+          "id": "c0dfaf32",
+          "priority": "Low",
+          "category": "Resume Structure & Section Completeness",
+          "title": "No Professional Summary section",
+          "explanation": "A short introductory profile or summary helps both ATS and recruiters quickly grasp your level. (Deduction: -1.0 pts)",
+          "example_fix": "Include a 2-3 sentence 'Professional Summary' at the top of your resume.",
+          "suggested_revision": null
+        }
+      ],
+      "ats_formatting_warnings": [],
+      "job_comparison": {
+        "job_title_detected": null,
+        "seniority_match": "Professional",
+        "years_experience_required": null,
+        "years_experience_found": 4.0,
+        "degree_required": null,
+        "degree_found": null,
+        "key_responsibilities_matched": [],
+        "key_responsibilities_missing": []
+      }
+    },
+    "suggestions": [
+      {
+        "id": "84d101a8",
+        "section": "Work Experience",
+        "original_text": "Developed Python scripts for data processing tasks.",
+        "suggested_text": "Developed Python scripts for data processing tasks, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      }
+    ]
+  },
+  "no_metrics_passive": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 90,
+      "raw_text": "Alex Ray\nalex.ray@example.com | (646) 555-0119 | New York, NY\n\nProfessional Summary\nSoftware engineer focused on backend services and test automation.\n\nTechnical Skills\nPython, Selenium, Pytest, Docker, SQL\n\nWork Experience\nQA Automation Engineer - TestWorks (2021 - Present)\n\u2022 Responsible for developing automated regression suites for the checkout platform.\n\u2022 Worked on building API test frameworks for payment services.\n\u2022 Helped with maintaining CI pipelines for nightly test execution.\n\u2022 Develop test plans and automation scripts for new features.\n\nEducation\nBachelor of Engineering in Computer Engineering - State University (2021)",
+      "contact_info": {
+        "email": "alex.ray@example.com",
+        "phone": "(646) 555-0119",
+        "linkedin": null,
+        "github": null,
+        "location": "New York, NY",
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Alex Ray\nalex.ray@example.com | (646) 555-0119 | New York, NY",
+          "bullets": []
+        },
+        {
+          "name": "summary",
+          "raw_title": "Professional Summary",
+          "content": "Software engineer focused on backend services and test automation.",
+          "bullets": [
+            "Software engineer focused on backend services and test automation."
+          ]
+        },
+        {
+          "name": "skills",
+          "raw_title": "Technical Skills",
+          "content": "Python, Selenium, Pytest, Docker, SQL",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Work Experience",
+          "content": "QA Automation Engineer - TestWorks (2021 - Present)\n\u2022 Responsible for developing automated regression suites for the checkout platform.\n\u2022 Worked on building API test frameworks for payment services.\n\u2022 Helped with maintaining CI pipelines for nightly test execution.\n\u2022 Develop test plans and automation scripts for new features.",
+          "bullets": [
+            "Responsible for developing automated regression suites for the checkout platform.",
+            "Worked on building API test frameworks for payment services.",
+            "Helped with maintaining CI pipelines for nightly test execution.",
+            "Develop test plans and automation scripts for new features."
+          ]
+        },
+        {
+          "name": "education",
+          "raw_title": "Education",
+          "content": "Bachelor of Engineering in Computer Engineering - State University (2021)",
+          "bullets": []
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 69,
+      "tier": "Fair",
+      "mode": "job_matched",
+      "mode_description": "Job-Specific Fit Mode: Scored against the requirements and target keywords of the supplied job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 8.4,
+          "max_points": 30.0,
+          "score_percentage": 28.0,
+          "status": "needs_improvement",
+          "summary": "Scored 8.4/30.0 based on skill coverage.",
+          "evidence": [
+            "Matched 3 out of 12 key skills (3 exact, 0 via synonyms)."
+          ],
+          "deductions": [
+            {
+              "points_lost": 14.1,
+              "reason": "Missing 5 required skills from job description",
+              "evidence": "Target role specifically lists: Cloud, Postgresql, Fastapi, Kubernetes, Aws",
+              "fix_suggestion": "Integrate authentic examples of Cloud, Postgresql, Fastapi into your skills and project bullets."
+            }
+          ],
+          "recommendations": [
+            "Integrate authentic examples of Cloud, Postgresql, Fastapi into your skills and project bullets."
+          ]
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 25.0,
+          "max_points": 25.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Experience scored 25.0/25.0 points based on 5.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~5.0 estimated years of experience.",
+            "Contains 4 detailed experience bullet points.",
+            "Meets or exceeds required experience: 5.0 years found vs 5 years required."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 15.0,
+          "max_points": 15.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Education scored 15.0/15.0 points.",
+          "evidence": [
+            "Identified education credential: Bachelor.",
+            "Meets education requirement (Bachelor meets or exceeds Bachelor)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 4.0,
+          "max_points": 10.0,
+          "score_percentage": 40.0,
+          "status": "needs_improvement",
+          "summary": "Measurable impact scored 4.0/10.0 points (0 metrics in 4 bullets).",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 2.5,
+              "reason": "Passive role descriptions",
+              "evidence": "Only 1 of 4 bullets begin with strong action verbs.",
+              "fix_suggestion": "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'."
+            },
+            {
+              "points_lost": 3.5,
+              "reason": "Lack of quantifiable metrics or business impact",
+              "evidence": "Few or no numeric figures, percentage improvements, or scale indicators were found in your bullets.",
+              "fix_suggestion": "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'."
+            }
+          ],
+          "recommendations": [
+            "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'.",
+            "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'."
+          ]
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Structure scored 10.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Complete contact details found (email and phone number verified).",
+            "Standard section recognized: Work Experience.",
+            "Standard section recognized: Skills / Technologies.",
+            "Standard section recognized: Education.",
+            "Professional Summary / Profile section included."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 7.0,
+          "max_points": 10.0,
+          "score_percentage": 70.0,
+          "status": "good",
+          "summary": "ATS readability scored 7.0/10.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 3.0,
+              "reason": "Resume is excessively brief",
+              "evidence": "Total word count is only 90 words.",
+              "fix_suggestion": "Expand upon your responsibilities, technologies, and achievements."
+            }
+          ],
+          "recommendations": [
+            "Expand upon your responsibilities, technologies, and achievements."
+          ]
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 12,
+        "matched_exact": [
+          {
+            "skill": "Python",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Docker",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Backend",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          }
+        ],
+        "matched_synonyms": [],
+        "missing_required": [
+          {
+            "skill": "Cloud",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Postgresql",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Fastapi",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Kubernetes",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Aws",
+            "category": "Technical",
+            "importance": "required",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          }
+        ],
+        "missing_preferred": [
+          {
+            "skill": "Typescript",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Caching",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Redis",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Frontend",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          }
+        ],
+        "other_resume_skills": [
+          "Api",
+          "Ci",
+          "Selenium",
+          "Sql",
+          "Unit Testing"
+        ]
+      },
+      "strengths": [
+        "Relevant Experience & Responsibilities: Experience scored 25.0/25.0 points based on 5.0 estimated years and role depth.",
+        "Education & Qualifications: Education scored 15.0/15.0 points.",
+        "Resume Structure & Section Completeness: Structure scored 10.0/10.0 points based on section completeness."
+      ],
+      "areas_for_improvement": [
+        "Skills & Keyword Alignment: Scored 8.4/30.0 based on skill coverage.",
+        "Measurable Achievements & Impact: Measurable impact scored 4.0/10.0 points (0 metrics in 4 bullets)."
+      ],
+      "prioritized_action_items": [
+        {
+          "id": "b21872d2",
+          "priority": "High",
+          "category": "Skills & Keyword Alignment",
+          "title": "Missing 5 required skills from job description",
+          "explanation": "Target role specifically lists: Cloud, Postgresql, Fastapi, Kubernetes, Aws (Deduction: -14.1 pts)",
+          "example_fix": "Integrate authentic examples of Cloud, Postgresql, Fastapi into your skills and project bullets.",
+          "suggested_revision": null
+        },
+        {
+          "id": "ab6e26d6",
+          "priority": "Medium",
+          "category": "Measurable Achievements & Impact",
+          "title": "Passive role descriptions",
+          "explanation": "Only 1 of 4 bullets begin with strong action verbs. (Deduction: -2.5 pts)",
+          "example_fix": "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "c6bac6d3",
+          "priority": "Medium",
+          "category": "Measurable Achievements & Impact",
+          "title": "Lack of quantifiable metrics or business impact",
+          "explanation": "Few or no numeric figures, percentage improvements, or scale indicators were found in your bullets. (Deduction: -3.5 pts)",
+          "example_fix": "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "dd1f5a9d",
+          "priority": "Medium",
+          "category": "ATS Readability & Formatting",
+          "title": "Resume is excessively brief",
+          "explanation": "Total word count is only 90 words. (Deduction: -3.0 pts)",
+          "example_fix": "Expand upon your responsibilities, technologies, and achievements.",
+          "suggested_revision": null
+        }
+      ],
+      "ats_formatting_warnings": [],
+      "job_comparison": {
+        "job_title_detected": null,
+        "seniority_match": "Resume: Professional / Target: Senior",
+        "years_experience_required": 5,
+        "years_experience_found": 5.0,
+        "degree_required": "Bachelor",
+        "degree_found": "Bachelor",
+        "key_responsibilities_matched": [],
+        "key_responsibilities_missing": []
+      }
+    },
+    "suggestions": [
+      {
+        "id": "514f52e5",
+        "section": "Work Experience",
+        "original_text": "Responsible for developing automated regression suites for the checkout platform.",
+        "suggested_text": "Spearheaded development of automated regression suites for the checkout platform, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Replaced passive role description ('responsible for/worked on') with an active, leadership-focused verb and outcome-driven framing.",
+        "category": "Action Verbs & Impact",
+        "status": "pending"
+      },
+      {
+        "id": "a4f86c38",
+        "section": "Work Experience",
+        "original_text": "Worked on building API test frameworks for payment services.",
+        "suggested_text": "Engineered and scaled API test frameworks for payment services, expanding automated test coverage to 90%+ and accelerating regression verification cycles.",
+        "rationale": "Replaced passive role description ('responsible for/worked on') with an active, leadership-focused verb and outcome-driven framing.",
+        "category": "Action Verbs & Impact",
+        "status": "pending"
+      },
+      {
+        "id": "35ee37e8",
+        "section": "Work Experience",
+        "original_text": "Helped with maintaining CI pipelines for nightly test execution.",
+        "suggested_text": "Collaborated cross-functionally to deliver maintaining CI pipelines for nightly test execution, expanding automated test coverage to 90%+ and accelerating regression verification cycles.",
+        "rationale": "Replaced passive role description ('responsible for/worked on') with an active, leadership-focused verb and outcome-driven framing.",
+        "category": "Action Verbs & Impact",
+        "status": "pending"
+      },
+      {
+        "id": "de1f5be9",
+        "section": "Work Experience",
+        "original_text": "Develop test plans and automation scripts for new features.",
+        "suggested_text": "Developed test plans and automation scripts for new features, expanding automated test coverage to 90%+ and accelerating regression verification cycles.",
+        "rationale": "Conjugated opening verb to past-tense 'Developed' and anchored technical execution with measurable business outcomes.",
+        "category": "Action Verbs & Impact",
+        "status": "pending"
+      },
+      {
+        "id": "76136582",
+        "section": "Professional Summary",
+        "original_text": "Software engineer focused on backend services and test automation.",
+        "suggested_text": "Software engineer focused on backend services and test automation Proficient in Cloud, Postgresql, Fastapi.",
+        "rationale": "Highlighted key required technologies (Cloud, Postgresql, Fastapi) directly in your summary for high ATS keyword ranking.",
+        "category": "Keyword Alignment",
+        "status": "pending"
+      }
+    ]
+  },
+  "synonym_match": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 64,
+      "raw_text": "Kim Park\nkim.park@example.com | (206) 555-0173\n\nProfessional Summary\nPlatform engineer with 5+ years of experience running container platforms.\n\nTechnical Skills\nk8s, golang, postgres, js, docker\n\nWork Experience\nPlatform Engineer - CloudOps (2020 - Present)\n\u2022 Deployed golang services on k8s clusters serving 500k requests daily.\n\u2022 Automated postgres backups and monitoring with Prometheus.\n\nEducation\nBachelor of Science in Information Systems - City University (2020)",
+      "contact_info": {
+        "email": "kim.park@example.com",
+        "phone": "(206) 555-0173",
+        "linkedin": null,
+        "github": null,
+        "location": null,
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Kim Park\nkim.park@example.com | (206) 555-0173",
+          "bullets": []
+        },
+        {
+          "name": "summary",
+          "raw_title": "Professional Summary",
+          "content": "Platform engineer with 5+ years of experience running container platforms.",
+          "bullets": [
+            "Platform engineer with 5+ years of experience running container platforms."
+          ]
+        },
+        {
+          "name": "skills",
+          "raw_title": "Technical Skills",
+          "content": "k8s, golang, postgres, js, docker",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Work Experience",
+          "content": "Platform Engineer - CloudOps (2020 - Present)\n\u2022 Deployed golang services on k8s clusters serving 500k requests daily.\n\u2022 Automated postgres backups and monitoring with Prometheus.",
+          "bullets": [
+            "Deployed golang services on k8s clusters serving 500k requests daily.",
+            "Automated postgres backups and monitoring with Prometheus."
+          ]
+        },
+        {
+          "name": "education",
+          "raw_title": "Education",
+          "content": "Bachelor of Science in Information Systems - City University (2020)",
+          "bullets": []
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 86,
+      "tier": "Strong",
+      "mode": "job_matched",
+      "mode_description": "Job-Specific Fit Mode: Scored against the requirements and target keywords of the supplied job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 22.5,
+          "max_points": 30.0,
+          "score_percentage": 75.0,
+          "status": "good",
+          "summary": "Scored 22.5/30.0 based on skill coverage.",
+          "evidence": [
+            "Matched 5 out of 7 key skills (1 exact, 4 via synonyms).",
+            "Recognized synonym mappings: Javascript (via 'js'), Postgresql (via 'postgres'), Kubernetes (via 'k8s')."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 21.0,
+          "max_points": 25.0,
+          "score_percentage": 84.0,
+          "status": "strong",
+          "summary": "Experience scored 21.0/25.0 points based on 6.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~6.0 estimated years of experience."
+          ],
+          "deductions": [
+            {
+              "points_lost": 4.0,
+              "reason": "Insufficient experience bullet points",
+              "evidence": "Found only 2 bullet points in work experience.",
+              "fix_suggestion": "Add 3-5 structured bullet points per role describing your responsibilities and achievements."
+            }
+          ],
+          "recommendations": [
+            "Add 3-5 structured bullet points per role describing your responsibilities and achievements."
+          ]
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 15.0,
+          "max_points": 15.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Education scored 15.0/15.0 points.",
+          "evidence": [
+            "Identified education credential: Bachelor."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Measurable impact scored 10.0/10.0 points (1 metrics in 2 bullets).",
+          "evidence": [
+            "Strong action verb usage: 2/2 bullets start with proactive impact verbs.",
+            "Quantifiable impact demonstrated in 1/2 bullets (e.g., 500k)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Structure scored 10.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Complete contact details found (email and phone number verified).",
+            "Standard section recognized: Work Experience.",
+            "Standard section recognized: Skills / Technologies.",
+            "Standard section recognized: Education.",
+            "Professional Summary / Profile section included."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 7.0,
+          "max_points": 10.0,
+          "score_percentage": 70.0,
+          "status": "good",
+          "summary": "ATS readability scored 7.0/10.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 3.0,
+              "reason": "Resume is excessively brief",
+              "evidence": "Total word count is only 64 words.",
+              "fix_suggestion": "Expand upon your responsibilities, technologies, and achievements."
+            }
+          ],
+          "recommendations": [
+            "Expand upon your responsibilities, technologies, and achievements."
+          ]
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 7,
+        "matched_exact": [
+          {
+            "skill": "Docker",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          }
+        ],
+        "matched_synonyms": [
+          {
+            "skill": "Javascript",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "synonym",
+            "matched_via": "js",
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "Postgresql",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "synonym",
+            "matched_via": "postgres",
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Kubernetes",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "synonym",
+            "matched_via": "k8s",
+            "frequency_in_resume": 2
+          },
+          {
+            "skill": "Go",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "synonym",
+            "matched_via": "golang",
+            "frequency_in_resume": 2
+          }
+        ],
+        "missing_required": [],
+        "missing_preferred": [
+          {
+            "skill": "Terraform",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          },
+          {
+            "skill": "Redis",
+            "category": "Technical",
+            "importance": "preferred",
+            "matched": false,
+            "match_type": "missing",
+            "matched_via": null,
+            "frequency_in_resume": 0
+          }
+        ],
+        "other_resume_skills": [
+          "Monitoring",
+          "Prometheus"
+        ]
+      },
+      "strengths": [
+        "Relevant Experience & Responsibilities: Experience scored 21.0/25.0 points based on 6.0 estimated years and role depth.",
+        "Education & Qualifications: Education scored 15.0/15.0 points.",
+        "Measurable Achievements & Impact: Measurable impact scored 10.0/10.0 points (1 metrics in 2 bullets).",
+        "Resume Structure & Section Completeness: Structure scored 10.0/10.0 points based on section completeness."
+      ],
+      "areas_for_improvement": [],
+      "prioritized_action_items": [
+        {
+          "id": "0b37844c",
+          "priority": "High",
+          "category": "Relevant Experience & Responsibilities",
+          "title": "Insufficient experience bullet points",
+          "explanation": "Found only 2 bullet points in work experience. (Deduction: -4.0 pts)",
+          "example_fix": "Add 3-5 structured bullet points per role describing your responsibilities and achievements.",
+          "suggested_revision": null
+        },
+        {
+          "id": "6984cdf7",
+          "priority": "Medium",
+          "category": "ATS Readability & Formatting",
+          "title": "Resume is excessively brief",
+          "explanation": "Total word count is only 64 words. (Deduction: -3.0 pts)",
+          "example_fix": "Expand upon your responsibilities, technologies, and achievements.",
+          "suggested_revision": null
+        }
+      ],
+      "ats_formatting_warnings": [],
+      "job_comparison": {
+        "job_title_detected": null,
+        "seniority_match": "Professional",
+        "years_experience_required": null,
+        "years_experience_found": 6.0,
+        "degree_required": null,
+        "degree_found": "Bachelor",
+        "key_responsibilities_matched": [],
+        "key_responsibilities_missing": []
+      }
+    },
+    "suggestions": [
+      {
+        "id": "86763677",
+        "section": "Work Experience",
+        "original_text": "Deployed golang services on k8s clusters serving 500k requests daily.",
+        "suggested_text": "Deployed golang services on k8s clusters serving 500k requests daily, cutting deployment cycle duration by 50% through automated pipeline triggers.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "e74980ee",
+        "section": "Work Experience",
+        "original_text": "Automated postgres backups and monitoring with Prometheus.",
+        "suggested_text": "Automated postgres backups and monitoring with Prometheus, optimizing query execution plans and reducing database server load by 40%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      }
+    ]
+  },
+  "seniority_education_gap": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 60,
+      "raw_text": "Tom Reed\ntom.reed@example.com | (312) 555-0126\n\nProfessional Summary\nJunior developer with 2+ years of experience in web development.\n\nTechnical Skills\nJavaScript, React, HTML, CSS, Git\n\nWork Experience\nJunior Developer - WebStudio (2024 - Present)\n\u2022 Developed marketing pages in React for 30 clients.\n\u2022 Implemented responsive layouts improving mobile conversion.\n\nEducation\nBachelor of Arts in Design - Art Institute (2024)",
+      "contact_info": {
+        "email": "tom.reed@example.com",
+        "phone": "(312) 555-0126",
+        "linkedin": null,
+        "github": null,
+        "location": "Technical Skills\nJavaScript, React",
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "contact_header",
+          "raw_title": "Contact & Header",
+          "content": "Tom Reed\ntom.reed@example.com | (312) 555-0126",
+          "bullets": []
+        },
+        {
+          "name": "summary",
+          "raw_title": "Professional Summary",
+          "content": "Junior developer with 2+ years of experience in web development.",
+          "bullets": [
+            "Junior developer with 2+ years of experience in web development."
+          ]
+        },
+        {
+          "name": "skills",
+          "raw_title": "Technical Skills",
+          "content": "JavaScript, React, HTML, CSS, Git",
+          "bullets": []
+        },
+        {
+          "name": "experience",
+          "raw_title": "Work Experience",
+          "content": "Junior Developer - WebStudio (2024 - Present)\n\u2022 Developed marketing pages in React for 30 clients.\n\u2022 Implemented responsive layouts improving mobile conversion.",
+          "bullets": [
+            "Developed marketing pages in React for 30 clients.",
+            "Implemented responsive layouts improving mobile conversion."
+          ]
+        },
+        {
+          "name": "education",
+          "raw_title": "Education",
+          "content": "Bachelor of Arts in Design - Art Institute (2024)",
+          "bullets": []
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 78,
+      "tier": "Good",
+      "mode": "job_matched",
+      "mode_description": "Job-Specific Fit Mode: Scored against the requirements and target keywords of the supplied job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 30.0,
+          "max_points": 30.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Scored 30.0/30.0 based on skill coverage.",
+          "evidence": [
+            "Matched 2 out of 2 key skills (2 exact, 0 via synonyms)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 10.0,
+          "max_points": 25.0,
+          "score_percentage": 40.0,
+          "status": "needs_improvement",
+          "summary": "Experience scored 10.0/25.0 points based on 2.0 estimated years and role depth.",
+          "evidence": [
+            "Detected dedicated Work Experience section with ~2.0 estimated years of experience."
+          ],
+          "deductions": [
+            {
+              "points_lost": 4.0,
+              "reason": "Insufficient experience bullet points",
+              "evidence": "Found only 2 bullet points in work experience.",
+              "fix_suggestion": "Add 3-5 structured bullet points per role describing your responsibilities and achievements."
+            },
+            {
+              "points_lost": 8.0,
+              "reason": "Years of experience gap (2.0 yrs found vs 8+ yrs requested)",
+              "evidence": "Job requires 8+ years; resume shows approximately 2.0 years.",
+              "fix_suggestion": "Highlight freelance, academic, or earlier projects that contribute toward the 8-year requirement."
+            },
+            {
+              "points_lost": 3.0,
+              "reason": "Seniority level mismatch (Target: Staff)",
+              "evidence": "Target role is Staff, but resume positions at Junior level.",
+              "fix_suggestion": "Frame your responsibilities with more senior leadership verbs (e.g., 'Spearheaded', 'Mentored', 'Architected')."
+            }
+          ],
+          "recommendations": [
+            "Add 3-5 structured bullet points per role describing your responsibilities and achievements.",
+            "Highlight freelance, academic, or earlier projects that contribute toward the 8-year requirement.",
+            "Frame your responsibilities with more senior leadership verbs (e.g., 'Spearheaded', 'Mentored', 'Architected')."
+          ]
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 11.0,
+          "max_points": 15.0,
+          "score_percentage": 73.3,
+          "status": "good",
+          "summary": "Education scored 11.0/15.0 points.",
+          "evidence": [
+            "Identified education credential: Bachelor."
+          ],
+          "deductions": [
+            {
+              "points_lost": 4.0,
+              "reason": "Education level below target qualification (Bachelor vs Master required)",
+              "evidence": "Job posting lists Master qualification, while resume reflects Bachelor.",
+              "fix_suggestion": "Highlight equivalent industry experience or specialized certifications demonstrating Master-level mastery."
+            }
+          ],
+          "recommendations": [
+            "Highlight equivalent industry experience or specialized certifications demonstrating Master-level mastery."
+          ]
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Measurable impact scored 10.0/10.0 points (1 metrics in 2 bullets).",
+          "evidence": [
+            "Strong action verb usage: 2/2 bullets start with proactive impact verbs.",
+            "Quantifiable impact demonstrated in 1/2 bullets (e.g., 30 clients)."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 10.0,
+          "max_points": 10.0,
+          "score_percentage": 100.0,
+          "status": "strong",
+          "summary": "Structure scored 10.0/10.0 points based on section completeness.",
+          "evidence": [
+            "Complete contact details found (email and phone number verified).",
+            "Standard section recognized: Work Experience.",
+            "Standard section recognized: Skills / Technologies.",
+            "Standard section recognized: Education.",
+            "Professional Summary / Profile section included."
+          ],
+          "deductions": [],
+          "recommendations": []
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 7.0,
+          "max_points": 10.0,
+          "score_percentage": 70.0,
+          "status": "good",
+          "summary": "ATS readability scored 7.0/10.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 3.0,
+              "reason": "Resume is excessively brief",
+              "evidence": "Total word count is only 60 words.",
+              "fix_suggestion": "Expand upon your responsibilities, technologies, and achievements."
+            }
+          ],
+          "recommendations": [
+            "Expand upon your responsibilities, technologies, and achievements."
+          ]
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 2,
+        "matched_exact": [
+          {
+            "skill": "Javascript",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 1
+          },
+          {
+            "skill": "React",
+            "category": "Technical",
+            "importance": "required",
+            "matched": true,
+            "match_type": "exact",
+            "matched_via": null,
+            "frequency_in_resume": 2
+          }
+        ],
+        "matched_synonyms": [],
+        "missing_required": [],
+        "missing_preferred": [],
+        "other_resume_skills": [
+          "Css",
+          "Git",
+          "Html"
+        ]
+      },
+      "strengths": [
+        "Skills & Keyword Alignment: Scored 30.0/30.0 based on skill coverage.",
+        "Measurable Achievements & Impact: Measurable impact scored 10.0/10.0 points (1 metrics in 2 bullets).",
+        "Resume Structure & Section Completeness: Structure scored 10.0/10.0 points based on section completeness."
+      ],
+      "areas_for_improvement": [
+        "Relevant Experience & Responsibilities: Experience scored 10.0/25.0 points based on 2.0 estimated years and role depth."
+      ],
+      "prioritized_action_items": [
+        {
+          "id": "92d642f9",
+          "priority": "High",
+          "category": "Relevant Experience & Responsibilities",
+          "title": "Insufficient experience bullet points",
+          "explanation": "Found only 2 bullet points in work experience. (Deduction: -4.0 pts)",
+          "example_fix": "Add 3-5 structured bullet points per role describing your responsibilities and achievements.",
+          "suggested_revision": null
+        },
+        {
+          "id": "dd329012",
+          "priority": "High",
+          "category": "Relevant Experience & Responsibilities",
+          "title": "Years of experience gap (2.0 yrs found vs 8+ yrs requested)",
+          "explanation": "Job requires 8+ years; resume shows approximately 2.0 years. (Deduction: -8.0 pts)",
+          "example_fix": "Highlight freelance, academic, or earlier projects that contribute toward the 8-year requirement.",
+          "suggested_revision": null
+        },
+        {
+          "id": "9abf0ab4",
+          "priority": "High",
+          "category": "Education & Qualifications",
+          "title": "Education level below target qualification (Bachelor vs Master required)",
+          "explanation": "Job posting lists Master qualification, while resume reflects Bachelor. (Deduction: -4.0 pts)",
+          "example_fix": "Highlight equivalent industry experience or specialized certifications demonstrating Master-level mastery.",
+          "suggested_revision": null
+        },
+        {
+          "id": "378bae49",
+          "priority": "Medium",
+          "category": "Relevant Experience & Responsibilities",
+          "title": "Seniority level mismatch (Target: Staff)",
+          "explanation": "Target role is Staff, but resume positions at Junior level. (Deduction: -3.0 pts)",
+          "example_fix": "Frame your responsibilities with more senior leadership verbs (e.g., 'Spearheaded', 'Mentored', 'Architected').",
+          "suggested_revision": null
+        },
+        {
+          "id": "6497167d",
+          "priority": "Medium",
+          "category": "ATS Readability & Formatting",
+          "title": "Resume is excessively brief",
+          "explanation": "Total word count is only 60 words. (Deduction: -3.0 pts)",
+          "example_fix": "Expand upon your responsibilities, technologies, and achievements.",
+          "suggested_revision": null
+        }
+      ],
+      "ats_formatting_warnings": [],
+      "job_comparison": {
+        "job_title_detected": null,
+        "seniority_match": "Resume: Junior / Target: Staff",
+        "years_experience_required": 8,
+        "years_experience_found": 2.0,
+        "degree_required": "Master",
+        "degree_found": "Bachelor",
+        "key_responsibilities_matched": [],
+        "key_responsibilities_missing": []
+      }
+    },
+    "suggestions": [
+      {
+        "id": "2559fc42",
+        "section": "Work Experience",
+        "original_text": "Developed marketing pages in React for 30 clients.",
+        "suggested_text": "Developed marketing pages in React for 30 clients, improving client-side rendering speed and boosting user engagement by 20%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      },
+      {
+        "id": "4f5af46c",
+        "section": "Work Experience",
+        "original_text": "Implemented responsive layouts improving mobile conversion.",
+        "suggested_text": "Implemented responsive layouts improving mobile conversion, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      }
+    ]
+  },
+  "tiny_resume_only": {
+    "parsed": {
+      "filename": "resume.pdf",
+      "file_type": "pdf",
+      "page_count": 1,
+      "word_count": 8,
+      "raw_text": "John Doe\njohn@example.com\nSoftware developer looking for work.",
+      "contact_info": {
+        "email": "john@example.com",
+        "phone": null,
+        "linkedin": null,
+        "github": null,
+        "location": null,
+        "portfolio": null
+      },
+      "sections": [
+        {
+          "name": "general",
+          "raw_title": "Resume Content",
+          "content": "John Doe\njohn@example.com\nSoftware developer looking for work.",
+          "bullets": [
+            "Software developer looking for work."
+          ]
+        }
+      ],
+      "is_scanned_pdf": false,
+      "ocr_recommended": false,
+      "warnings": []
+    },
+    "scorecard": {
+      "overall_score": 45,
+      "tier": "Needs Improvement",
+      "mode": "resume_only",
+      "mode_description": "General ATS Health Mode: Evaluated for industry-standard ATS parsing compliance, structural completeness, quantifiable impact, and formatting without a specific job description.",
+      "dimension_scores": {
+        "skills_alignment": {
+          "key": "skills_alignment",
+          "name": "Skills & Keyword Alignment",
+          "points_earned": 10.0,
+          "max_points": 20.0,
+          "score_percentage": 50.0,
+          "status": "needs_improvement",
+          "summary": "Scored 10.0/20.0 based on skill coverage.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 10.0,
+              "reason": "Low technical skill density",
+              "evidence": "Only 0 distinct technology keywords found.",
+              "fix_suggestion": "Add a dedicated Technical Skills section grouping languages, frameworks, cloud tools, and databases."
+            }
+          ],
+          "recommendations": [
+            "Add a dedicated Technical Skills section grouping languages, frameworks, cloud tools, and databases."
+          ]
+        },
+        "relevant_experience": {
+          "key": "relevant_experience",
+          "name": "Relevant Experience & Responsibilities",
+          "points_earned": 11.0,
+          "max_points": 25.0,
+          "score_percentage": 44.0,
+          "status": "needs_improvement",
+          "summary": "Experience scored 11.0/25.0 points based on 2.0 estimated years and role depth.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 10.0,
+              "reason": "Missing dedicated 'Work Experience' section",
+              "evidence": "No section explicitly labeled 'Experience', 'Work History', or 'Employment' was found.",
+              "fix_suggestion": "Create a clearly marked 'Work Experience' or 'Professional Experience' section header."
+            },
+            {
+              "points_lost": 4.0,
+              "reason": "Insufficient experience bullet points",
+              "evidence": "Found only 0 bullet points in work experience.",
+              "fix_suggestion": "Add 3-5 structured bullet points per role describing your responsibilities and achievements."
+            }
+          ],
+          "recommendations": [
+            "Create a clearly marked 'Work Experience' or 'Professional Experience' section header.",
+            "Add 3-5 structured bullet points per role describing your responsibilities and achievements."
+          ]
+        },
+        "education_qualifications": {
+          "key": "education_qualifications",
+          "name": "Education & Qualifications",
+          "points_earned": 9.0,
+          "max_points": 15.0,
+          "score_percentage": 60.0,
+          "status": "good",
+          "summary": "Education scored 9.0/15.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 6.0,
+              "reason": "Missing Education section or identifiable degree",
+              "evidence": "No clear educational degree or Education section was detected.",
+              "fix_suggestion": "Add a dedicated 'Education' section stating your institution, degree title, and graduation year."
+            }
+          ],
+          "recommendations": [
+            "Add a dedicated 'Education' section stating your institution, degree title, and graduation year."
+          ]
+        },
+        "measurable_achievements": {
+          "key": "measurable_achievements",
+          "name": "Measurable Achievements & Impact",
+          "points_earned": 8.0,
+          "max_points": 20.0,
+          "score_percentage": 40.0,
+          "status": "needs_improvement",
+          "summary": "Measurable impact scored 8.0/20.0 points (0 metrics in 1 bullets).",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 5.0,
+              "reason": "Passive role descriptions",
+              "evidence": "Only 0 of 1 bullets begin with strong action verbs.",
+              "fix_suggestion": "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'."
+            },
+            {
+              "points_lost": 7.0,
+              "reason": "Lack of quantifiable metrics or business impact",
+              "evidence": "Few or no numeric figures, percentage improvements, or scale indicators were found in your bullets.",
+              "fix_suggestion": "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'."
+            }
+          ],
+          "recommendations": [
+            "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'.",
+            "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'."
+          ]
+        },
+        "resume_structure": {
+          "key": "resume_structure",
+          "name": "Resume Structure & Section Completeness",
+          "points_earned": 0.0,
+          "max_points": 10.0,
+          "score_percentage": 0.0,
+          "status": "needs_improvement",
+          "summary": "Structure scored 0.0/10.0 points based on section completeness.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 2.0,
+              "reason": "Missing vital contact details: Phone number",
+              "evidence": "Could not extract Phone number from the header.",
+              "fix_suggestion": "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers)."
+            },
+            {
+              "points_lost": 3.0,
+              "reason": "Missing standard section: Work Experience",
+              "evidence": "No section corresponding to 'Work Experience' was recognized by standard ATS header heuristics.",
+              "fix_suggestion": "Add a distinct section header titled 'Work Experience'."
+            },
+            {
+              "points_lost": 2.0,
+              "reason": "Missing standard section: Skills / Technologies",
+              "evidence": "No section corresponding to 'Skills / Technologies' was recognized by standard ATS header heuristics.",
+              "fix_suggestion": "Add a distinct section header titled 'Skills / Technologies'."
+            },
+            {
+              "points_lost": 2.0,
+              "reason": "Missing standard section: Education",
+              "evidence": "No section corresponding to 'Education' was recognized by standard ATS header heuristics.",
+              "fix_suggestion": "Add a distinct section header titled 'Education'."
+            },
+            {
+              "points_lost": 1.0,
+              "reason": "No Professional Summary section",
+              "evidence": "A short introductory profile or summary helps both ATS and recruiters quickly grasp your level.",
+              "fix_suggestion": "Include a 2-3 sentence 'Professional Summary' at the top of your resume."
+            }
+          ],
+          "recommendations": [
+            "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers).",
+            "Add a distinct section header titled 'Work Experience'.",
+            "Add a distinct section header titled 'Skills / Technologies'.",
+            "Add a distinct section header titled 'Education'.",
+            "Include a 2-3 sentence 'Professional Summary' at the top of your resume."
+          ]
+        },
+        "ats_readability": {
+          "key": "ats_readability",
+          "name": "ATS Readability & Formatting",
+          "points_earned": 7.0,
+          "max_points": 10.0,
+          "score_percentage": 70.0,
+          "status": "good",
+          "summary": "ATS readability scored 7.0/10.0 points.",
+          "evidence": [],
+          "deductions": [
+            {
+              "points_lost": 3.0,
+              "reason": "Resume is excessively brief",
+              "evidence": "Total word count is only 8 words.",
+              "fix_suggestion": "Expand upon your responsibilities, technologies, and achievements."
+            }
+          ],
+          "recommendations": [
+            "Expand upon your responsibilities, technologies, and achievements."
+          ]
+        }
+      },
+      "keyword_analysis": {
+        "total_jd_keywords": 0,
+        "matched_exact": [],
+        "matched_synonyms": [],
+        "missing_required": [],
+        "missing_preferred": [],
+        "other_resume_skills": []
+      },
+      "strengths": [],
+      "areas_for_improvement": [
+        "Skills & Keyword Alignment: Scored 10.0/20.0 based on skill coverage.",
+        "Relevant Experience & Responsibilities: Experience scored 11.0/25.0 points based on 2.0 estimated years and role depth.",
+        "Education & Qualifications: Education scored 9.0/15.0 points.",
+        "Measurable Achievements & Impact: Measurable impact scored 8.0/20.0 points (0 metrics in 1 bullets).",
+        "Resume Structure & Section Completeness: Structure scored 0.0/10.0 points based on section completeness."
+      ],
+      "prioritized_action_items": [
+        {
+          "id": "226f25f9",
+          "priority": "High",
+          "category": "Skills & Keyword Alignment",
+          "title": "Low technical skill density",
+          "explanation": "Only 0 distinct technology keywords found. (Deduction: -10.0 pts)",
+          "example_fix": "Add a dedicated Technical Skills section grouping languages, frameworks, cloud tools, and databases.",
+          "suggested_revision": null
+        },
+        {
+          "id": "bb8f4d79",
+          "priority": "High",
+          "category": "Relevant Experience & Responsibilities",
+          "title": "Missing dedicated 'Work Experience' section",
+          "explanation": "No section explicitly labeled 'Experience', 'Work History', or 'Employment' was found. (Deduction: -10.0 pts)",
+          "example_fix": "Create a clearly marked 'Work Experience' or 'Professional Experience' section header.",
+          "suggested_revision": null
+        },
+        {
+          "id": "8752063b",
+          "priority": "High",
+          "category": "Relevant Experience & Responsibilities",
+          "title": "Insufficient experience bullet points",
+          "explanation": "Found only 0 bullet points in work experience. (Deduction: -4.0 pts)",
+          "example_fix": "Add 3-5 structured bullet points per role describing your responsibilities and achievements.",
+          "suggested_revision": null
+        },
+        {
+          "id": "baae2caf",
+          "priority": "High",
+          "category": "Education & Qualifications",
+          "title": "Missing Education section or identifiable degree",
+          "explanation": "No clear educational degree or Education section was detected. (Deduction: -6.0 pts)",
+          "example_fix": "Add a dedicated 'Education' section stating your institution, degree title, and graduation year.",
+          "suggested_revision": null
+        },
+        {
+          "id": "a9da1176",
+          "priority": "High",
+          "category": "Measurable Achievements & Impact",
+          "title": "Passive role descriptions",
+          "explanation": "Only 0 of 1 bullets begin with strong action verbs. (Deduction: -5.0 pts)",
+          "example_fix": "Start bullet points with strong verbs (e.g. 'Architected', 'Engineered', 'Streamlined') instead of 'Responsible for' or 'Assisted with'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "495e0335",
+          "priority": "High",
+          "category": "Measurable Achievements & Impact",
+          "title": "Lack of quantifiable metrics or business impact",
+          "explanation": "Few or no numeric figures, percentage improvements, or scale indicators were found in your bullets. (Deduction: -7.0 pts)",
+          "example_fix": "Follow the Google XYZ formula: 'Accomplished [X] as measured by [Y], by doing [Z]'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "89adf012",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing vital contact details: Phone number",
+          "explanation": "Could not extract Phone number from the header. (Deduction: -2.0 pts)",
+          "example_fix": "Ensure your email and phone number are clearly visible at the top of your resume (not hidden in header/footer layers).",
+          "suggested_revision": null
+        },
+        {
+          "id": "4ada8952",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing standard section: Work Experience",
+          "explanation": "No section corresponding to 'Work Experience' was recognized by standard ATS header heuristics. (Deduction: -3.0 pts)",
+          "example_fix": "Add a distinct section header titled 'Work Experience'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "b230a5a4",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing standard section: Skills / Technologies",
+          "explanation": "No section corresponding to 'Skills / Technologies' was recognized by standard ATS header heuristics. (Deduction: -2.0 pts)",
+          "example_fix": "Add a distinct section header titled 'Skills / Technologies'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "050118ba",
+          "priority": "Medium",
+          "category": "Resume Structure & Section Completeness",
+          "title": "Missing standard section: Education",
+          "explanation": "No section corresponding to 'Education' was recognized by standard ATS header heuristics. (Deduction: -2.0 pts)",
+          "example_fix": "Add a distinct section header titled 'Education'.",
+          "suggested_revision": null
+        },
+        {
+          "id": "6a53c179",
+          "priority": "Medium",
+          "category": "ATS Readability & Formatting",
+          "title": "Resume is excessively brief",
+          "explanation": "Total word count is only 8 words. (Deduction: -3.0 pts)",
+          "example_fix": "Expand upon your responsibilities, technologies, and achievements.",
+          "suggested_revision": null
+        },
+        {
+          "id": "39817c00",
+          "priority": "Low",
+          "category": "Resume Structure & Section Completeness",
+          "title": "No Professional Summary section",
+          "explanation": "A short introductory profile or summary helps both ATS and recruiters quickly grasp your level. (Deduction: -1.0 pts)",
+          "example_fix": "Include a 2-3 sentence 'Professional Summary' at the top of your resume.",
+          "suggested_revision": null
+        }
+      ],
+      "ats_formatting_warnings": [],
+      "job_comparison": null
+    },
+    "suggestions": [
+      {
+        "id": "896f7945",
+        "section": "Work Experience",
+        "original_text": "Software developer looking for work.",
+        "suggested_text": "Software developer looking for work, driving measurable efficiency gains and reducing delivery turnaround time by 25%.",
+        "rationale": "Anchored technical accomplishment with a concrete, measurable business metric using the Google XYZ formula.",
+        "category": "Measurable Metrics",
+        "status": "pending"
+      }
+    ]
+  }
+}

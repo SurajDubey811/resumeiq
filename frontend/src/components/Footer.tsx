@@ -13,7 +13,7 @@ export const Footer: React.FC = () => {
         <div className="flex flex-wrap items-center gap-6">
           <div className="flex items-center gap-1.5 text-slate-400">
             <Lock className="w-3.5 h-3.5 text-emerald-400" />
-            <span>In-Memory Processing • No Database Retention</span>
+            <span>Browser-Only Demo • No Data Leaves Your Device</span>
           </div>
           <div className="flex items-center gap-1.5 text-slate-400">
             <ShieldCheck className="w-3.5 h-3.5 text-indigo-400" />
